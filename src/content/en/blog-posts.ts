@@ -616,7 +616,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
           "A guide to robots.txt, sitemap, llms.txt, Merchant Center, structured data and AI tools for e-commerce.",
         image: "/assets/blog-vizibilitate-google-ai.png",
         date: "2026-08-12",
-        modified: "2026-10-30",
+        modified: "2026-11-25",
         keywords: ["SEO for online store", "ecommerce SEO", "AI search", "Google Merchant Center", "robots.txt", "sitemap", "llms.txt", "AI-assisted search"],
       }),
       breadcrumb("google-ai-visibility", "Google and AI visibility"),
@@ -631,6 +631,8 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 <p>A good XML sitemap lists the canonical pages worth discovering: products, categories and articles. For a store with thousands of products, it shortens the path between a change and its discovery by the search engine. It must be generated automatically, updated when the catalog changes and declared in <code>robots.txt</code> and Search Console.</p>
 <h3>llms.txt: a useful summary, not a magic shortcut</h3>
 <p><code>llms.txt</code> gives AI systems a structured summary of the site and links to the important resources. It is an emerging convention, not a universal standard and not a confirmed ranking factor. Its value is clarity: it describes concisely what the store offers and where the canonical information is. In VidGo it is generated as part of the AI access layer, together with explicit rules for crawlers.</p>
+<h3>Server rendering: what the crawler receives on the first request</h3>
+<p>Access is not only permission. A crawler can be allowed in and still find nothing to read. A store that builds its pages in the visitor's browser sends it an almost empty page, and AI crawlers do not execute JavaScript. A server-rendered store sends complete HTML, with products, prices and links, ready to read. That is why server rendering sits underneath everything else: the sitemap, structured data and good copy do not help if the page arrives empty at whoever reads it. The details are in <a href="/en/blog/how-indexing-changed#cititori-noi">the article on page indexing</a>.</p>
 
 <h2 id="intelegere">2. Understanding: structured data and Google Merchant Center</h2>
 <p>A page looks obvious to a person: title, photo, price and buy button. For a machine, those have to be expressed without ambiguity. Structured data of the <code>Product</code>, <code>Offer</code> and <code>BreadcrumbList</code> types and the commercial policies turn the page into a machine-readable description.</p>
@@ -660,7 +662,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 <div class="callout"><strong>Being “ahead of time” does not mean promising that AI will automatically recommend the store.</strong> It means the infrastructure is prepared for the way modern engines consume information: accessible, structured, consistent and easy to verify.</div>
 
 <h2 id="vidgo">What is already included in VidGo</h2>
-<ul><li><code>robots.txt</code>, XML sitemap and <code>llms.txt</code> generated and maintained;</li><li>structured data for products and the store's architecture;</li><li>Google Merchant Center integration and synchronisation;</li><li>AI-assisted SEO evaluations for content and metadata;</li><li>smart search and autocomplete for the catalog;</li><li>technical monitoring, speed and continuous maintenance.</li></ul>
+<ul><li>pages rendered on the server, so complete HTML for any reader;</li><li><code>robots.txt</code>, XML sitemap and <code>llms.txt</code> generated and maintained;</li><li>structured data for products and the store's architecture;</li><li>Google Merchant Center integration and synchronisation;</li><li>AI-assisted SEO evaluations for content and metadata;</li><li>smart search and autocomplete for the catalog;</li><li>technical monitoring, speed and continuous maintenance.</li></ul>
 <p>These are things a store owner should not be obliged to buy separately, connect through plugins and check manually after every update. In VidGo, they are part of the platform.</p>
 
 <section class="sources"><h2>Sources and further reading</h2><ul><li><a href="https://developers.google.com/search/docs/specialty/ecommerce" rel="noopener">Google Search Central: SEO recommendations for e-commerce</a></li><li><a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" rel="noopener">Google: interpreting robots.txt</a></li><li><a href="https://support.google.com/merchants/answer/6069143" rel="noopener">Google Merchant Center: structured data for products</a></li><li><a href="https://support.google.com/merchants/answer/13889434" rel="noopener">Google Merchant Center: free product listings</a></li></ul></section>

@@ -27,7 +27,7 @@ const blogPosts = [
   { slug: "viteza-magazin-online", lastModified: "2026-11-17" },
   { slug: "cum-s-a-schimbat-indexarea", lastModified: "2026-10-30" },
   { slug: "structura-temei-magazin", lastModified: "2026-11-17" },
-  { slug: "vizibilitate-google-ai", lastModified: "2026-10-30" },
+  { slug: "vizibilitate-google-ai", lastModified: "2026-11-25" },
 ];
 
 const EN_LAST_MODIFIED = "2026-09-18";

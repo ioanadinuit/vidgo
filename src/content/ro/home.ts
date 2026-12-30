@@ -2,145 +2,158 @@ import type { HomeContent } from "@/content/types";
 
 export const home: HomeContent = {
   keywords: ["platform", "erp", "seo", "migration"],
-  badge: "Platformă de e-commerce construită și întreținută în România",
-  headline: "Magazinul tău online,",
-  typewriter: ["performant și modern.", "fără plugin-uri.", "pe serverul tău.", "cu facturi automate."],
-  intro:
-    "Viteza transformă traficul pe care îl plătești deja în comenzi. Automatizările te scot din munca de zi cu zi. Conformitatea fiscală și GDPR vin incluse, nu ca un proiect separat, plătit încă o dată.",
-  introAi:
-    "AI-ul completează elementele SEO goale din catalog, așa că scrii mai puțin și urci în căutări. Comenzile, facturile și datele clienților rămân deterministe și pe serverul tău, conform GDPR și ANAF.",
+  badge: "La deschidere, pregătit pentru performanță",
+  headline: "Tehnologiile companiilor din **Fortune 500**, pentru magazinul tău online.",
+  subline: "Menținute din interesul marilor corporații, astfel încât să ofere performanță și securitate superioare.",
   bookDemo: "Solicită un demo gratuit",
   seePlatform: { text: "Vezi tot ce conține", href: "/platforma" },
-  heroAlt: "Panoul de administrare VidGo pe laptop: lista de comenzi, cu logoul VidGo Technologies",
-  stats: [
-    { value: 100, suffix: "/100", label: "scor SEO, pe fiecare magazin" },
-    { value: 100000, suffix: "+", label: "produse în demo-ul de viteză" },
-    { value: 7010, suffix: "", label: "produse migrate la biotu.ro" },
-    { value: 0, suffix: "", label: "plugin-uri de întreținut" },
+  heroAlt: "Panoul de administrare Vendy Stack pe laptop: lista de comenzi, cu logoul Vendy Stack",
+  metrics: [
+    { value: "0", label: "incidente de securitate" },
+    { value: "99,99%", label: "disponibilitate" },
+    { value: "< 1,5 s", label: "încărcare pe mobil" },
+    { value: "0", label: "plugin-uri de întreținut" },
   ],
-  stackTitle: "Integrări făcute în platformă, nu cumpărate ca plugin",
-  stack: [
-    "Stripe",
-    "Netopia",
-    "e-Factura (XML UBL)",
-    "Google Merchant",
-    "Sign in with Google",
-    "Innoship",
-    "Disivo",
-    "Dyver.AI",
-    "Cloudflare",
-    "Hetzner",
-    "Scaleway",
-    "PostgreSQL",
-    "Redis",
-  ],
-  positioning: {
-    eyebrow: "Unde ne poziționăm",
-    title: "Deasupra nivelului de intrare, **aglomerat**.",
-    above: {
-      eyebrow: "Nivelul de deasupra",
-      title: "Magazine pentru care tehnologia actuală e depășită",
-      body: "Au nevoie de mai mult decât poate oferi o platformă găzduită all-in-one.",
-      chips: ["Server și date proprii", "Viteză la scară mare", "Automatizări incluse"],
-    },
-    entry: {
-      eyebrow: "Nivel de intrare",
-      title: "Magazine la început de drum",
-      body: "Soluții pentru lansarea primului magazin online. VidGo se adresează magazinelor care au depășit această etapă.",
-      tag: "",
-    },
+  services: {
+    title: "Servicii principale",
+    subtitle: "Un pachet complet, astfel încât tu să te ocupi de afacerea ta.",
+    items: ["Platformă e‑commerce", "Website Design", "Marketing", "Integrări complete cu ERP‑uri, CRM‑uri sau alte utilități"],
   },
-  why: {
-    eyebrow: "De ce nu un magazin pe plugin-uri",
-    title: "Pe platformele open source, viteza și securitatea sunt **proiecte separate**.",
-    description:
-      "Ambele se cumpără în plus, se întrețin de cineva și se strică la următorul update. La VidGo sunt platforma.",
-    speed: {
-      title: "Viteza cere o industrie întreagă",
-      p1: "Un ghid de 12 minute din Search Engine Journal explică de ce WooCommerce încetinește când clienții chiar folosesc magazinul, și ce trebuie montat ca să nu o facă: NGINX în loc de Apache, PHP-FPM, Redis cu Object Cache Pro, cron de sistem, cache pe straturi. Toate în plus, toate de întreținut.",
-      p2: "VidGo nu are de reparat nimic din lista aceea. Backend Java, Redis și pagini randate pe server sunt platforma, nu un proiect de tuning. Pe un catalog de 100.000 de produse, serverul răspunde sub 0,2 secunde pe desktop.",
-      link: "Articolul din Search Engine Journal",
-    },
-    doors: {
-      title: "Fiecare plugin e o ușă",
-      items: [
-        {
-          when: "Ianuarie 2026 · WooCommerce Square.",
-          body: "O vulnerabilitate permitea accesul neautentificat la metodele de plată salvate și efectuarea de plăți frauduloase. O problemă într-un singur plugin afecta direct siguranța plăților.",
-        },
-        {
-          when: "Iulie 2026 · PrestaShop.",
-          body: "Modulul ps_facetedsearch permitea preluarea completă a serverului cu o singură cerere, fără autentificare. Severitate: 10 din 10.",
-        },
-      ],
-      body: "VidGo integrează funcțiile esențiale în platformă, fără plugin-uri de magazin de întreținut separat. Plățile cu cardul sunt procesate de Stripe sau Netopia; datele cardurilor nu trec prin serverul magazinului.",
-      link: { text: "Cum e gândită securitatea", href: "/securitate" },
-    },
-  },
-  bento: {
-    eyebrow: "Ce conține",
-    title: "Tot ce îi trebuie unui magazin, **deja construit**.",
-    description:
-      "O singură aplicație: storefront, admin și backend. Fără chirie la app store, fără integrări fragile de întreținut.",
-    cards: [
-      {
-        name: "Viteză și SEO din prima zi",
-        description:
-          "Pagini randate pe server, URL-uri curate, canonicals, sitemap-uri, date structurate, robots.txt și llms.txt. Redirecționări 301 din adresele vechi la migrare.",
-        href: "/platforma#seo",
-        cta: "Detalii SEO, AEO, GEO",
-        points: ["SSR", "Scor SEO 100", "Sitemap automat", "JSON-LD", "llms.txt", "301 la migrare", "WebP"],
-      },
-      {
-        name: "Facturi și documente fiscale",
-        description:
-          "Factură automată la momentul potrivit pentru fiecare metodă de plată, proformă la transfer bancar, storno la ramburs, XML e-Factura, export pentru contabilitate.",
-        href: "/platforma#fiscal",
-        cta: "Cum se emit",
-        points: ["e-Factura XML", "Proformă", "Storno", "Export contabilitate"],
-      },
-      {
-        name: "Stocuri, variante, furnizori",
-        description:
-          "Gestiune de stoc cu prag și rezervare la comandă, produse cu variante, import CSV cu potrivire inteligentă, sincronizare din feed-urile furnizorilor.",
-        href: "/platforma#catalog",
-        cta: "Catalog și stocuri",
-        points: ["Prag de stoc", "Variante", "Import CSV", "Feed furnizori"],
-      },
-      {
-        name: "Comenzi, plăți, livrare",
-        description:
-          "Stripe, Netopia, transfer bancar și ramburs într-un singur flux. AWB generat automat prin Innoship la plasarea comenzii. Motor de rambursări cu toate efectele automate.",
-        href: "/platforma#comenzi",
-        cta: "Fluxul comenzii",
-        points: ["Stripe", "Netopia", "Transfer bancar", "Ramburs", "AWB Innoship", "Rambursări", "Retur digital"],
-      },
-    ],
-  },
-  measured: {
-    eyebrow: "Măsurat, nu promis",
-    title: "Un magazin real, testat cu instrumentul **Google**.",
-    body: "biotu.ro, magazin în funcțiune cu peste 7.000 de produse, măsurat pe mobil, varianta de test mai severă. Deschide linkul și rulează testul singur.",
+  pillars: {
+    eyebrow: "Performanță",
+    title: "Afacerea crește. Aplicația servește **fără întreruperi**.",
+    chart: { value: "99,99%", label: "disponibilitate", caption: "Un bun semnal de performanță: magazinul rămâne disponibil pe măsură ce crești." },
     items: [
-      "Performanță 95, accesibilitate 95, bune practici 100, SEO 100 (PageSpeed Insights, mobil, august 2026)",
-      "Audit SEO independent: A la toți factorii de care răspunde platforma",
-      "Demo cu 100.000 de produse: performanță 96 pe desktop, SEO 100, răspuns server sub 0,2 s (Lighthouse, 11.09.2026)",
-      "Domeniu nou, fără redirecționări, fără reclame: poziție medie 29,9 în Google la o lună de la indexare, cu circa 2.000 de produse încă necrawlate (Search Console, septembrie 2026)",
+      {
+        title: "Boți și trafic suportate, cu servire sub 1,5 s",
+        body: "Clienții sunt serviți într-un timp optim.",
+      },
+      {
+        title: "Tehnologiile companiilor Fortune 500 lucrează pentru tine",
+        body: "Așa cum lucrează și pentru marile corporații, care au interesul să le mențină mereu actualizate la ultimele cerințe tehnologice.",
+      },
+      {
+        title: "Securitatea companiilor financiare",
+        body: "Asigurată natural, din start. Fără incidentele de securitate din soluțiile și plugin-urile PHP.",
+      },
+      {
+        title: "Servere dedicate, adaptabile nevoilor tale",
+        body: "Scalabile când ai nevoie de mai multă putere pentru campanii.",
+      },
     ],
-    pagespeed: "Verifică biotu.ro pe PageSpeed",
-    demo: "Deschide demo-ul cu 100.000 de produse",
-    scores: [
-      { score: 95, label: "Performanță" },
-      { score: 95, label: "Accesibilitate" },
-      { score: 100, label: "Bune practici" },
-      { score: 100, label: "SEO" },
+    verify: "Verifică singur pe PageSpeed",
+  },
+  marketing: {
+    eyebrow: "Marketing",
+    title: "Integrări de marketing care **chiar funcționează**.",
+    items: [
+      {
+        title: "Pixel Google, Pixel Meta și Google Merchant Center",
+        body: "Integrate automat.",
+      },
+      {
+        title: "Tracking nativ al celor mai căutate și vizualizate produse",
+        body: "Live, direct în panoul de administrare.",
+      },
+      {
+        title: "Modern, cu AI acolo unde contează",
+        body: "",
+        chips: ["Completare automată SEO", "Evaluarea elementelor SEO", "Editare web fără cunoștințe tehnice", "Integrare chatbot", "Integrări GEO și AEO"],
+      },
+      {
+        title: "Emailuri automate, direct din platformă",
+        body: "Recuperarea coșului abandonat, solicitări de feedback și emailuri de reconectare.",
+      },
     ],
-    caption: "Google PageSpeed Insights, mobil · biotu.ro · august 2026",
+    live: {
+      title: "Produse urmărite",
+      badge: "Live",
+      searchedLabel: "Cele mai căutate",
+      viewedLabel: "Cele mai vizualizate",
+      searched: [
+        { name: "Pantofi sport de alergare", count: 184 },
+        { name: "Rucsac urban 25 L", count: 142 },
+        { name: "Căști wireless", count: 97 },
+        { name: "Ceas inteligent", count: 61 },
+      ],
+      viewed: [
+        { name: "Căști wireless", count: 412 },
+        { name: "Pantofi sport de alergare", count: 356 },
+        { name: "Lampă de birou LED", count: 228 },
+        { name: "Rucsac urban 25 L", count: 173 },
+      ],
+    },
+  },
+  flow: {
+    eyebrow: "Automatizări deterministe",
+    title: "De la comandă la expediere, **un singur flux**.",
+    description: "Fiecare pas îl pornește automat pe următorul, fie direct din platformă, fie prin integrările cu ERP-ul, fără nicio intervenție manuală. Aplicația știe să facă totul automat, cu respectarea confidențialității datelor.",
+    center: "Fără intervenție manuală",
+    forwardLabel: "Comanda",
+    returnLabel: "Returul, inclus",
+    forward: ["Plasare comandă", "Rezervare stoc", "Confirmare plată", "Emitere factură", "Emitere AWB", "Ridicare prin Innoship"],
+    back: ["Retur electronic", "Realocare stoc", "Factură de retur", "Rambursare automată*"],
+    note: "* Rambursarea automată funcționează la plățile prin Stripe.",
+  },
+  simple: {
+    eyebrow: "Fără complexitate",
+    title: "Integrare completă cu plăți, curieri,\nfacturi, marketplace, furnizori și **ERP**.",
+    description: "Fără plugin-uri. Totul vine inclus, din prima zi.",
+    tangle: "Upgrade-uri și integrări complicate",
+    clean: "Fără plugin-uri, totul inclus",
+    nodes: ["Plăți", "Curieri", "Facturi", "Marketplace", "Furnizori", "ERP"],
+  },
+  pricing: {
+    title: "Prețuri predictibile, fără costuri tranzacționale.",
+    body: "Știi costul dinainte.",
+  },
+  stack: {
+    techTitle: "Tehnologiile din platformă",
+    tech: ["Java 21", "Spring Boot", "PostgreSQL", "Redis", "jOOQ", "Liquibase", "HashiCorp Vault", "Nuxt", "Vue", "Docker", "Cloudflare"],
+    integrationsTitle: "Integrări făcute în platformă, nu cumpărate ca plugin",
+    integrations: ["Google Merchant", "eMAG", "Stripe", "Netopia", "e-Factura (XML UBL)", "Innoship", "Sign in with Google", "Meta Pixel", "Disivo", "Hetzner", "Scaleway"],
+  },
+  migration: {
+    eyebrow: "Migrare",
+    title: "Migrare ușoară, **fără bătăi de cap**.",
+    items: [
+      {
+        title: "Ne ocupăm noi de tot",
+        body: "Migrare de produse, funcționalități existente deja testate, integrări cu furnizorii, testări înainte de lansare. Îți punem site-ul înapoi GRATIS, într-o lună, dacă nu îți place.",
+      },
+      {
+        title: "Vizibil pentru tine din prima zi",
+        body: "Urmărești live magazinul în lucru.",
+      },
+      {
+        title: "0 pierderi pe SEO",
+        body: "La noi, SEO și prezența în Google se optimizează la migrare, pentru creștere. Linkurile vechi se păstrează.",
+      },
+    ],
+    figureAlt: "Un om se relaxează pe șezlong, cu o băutură în mână, cât timp are loc migrarea",
+  },
+  founder: {
+    eyebrow: "Cine construiește Vendy Stack",
+    name: "Ioana Dinu",
+    role: "Fondatoare Vendy Stack",
+    lead: "Primești consultanță tehnică de la o echipă completă, condusă de un expert în IT.",
+    body: [
+      "Programez de la 14 ani și am 15 ani de experiență în dezvoltare software. Am terminat Informatica la Universitatea Babeș-Bolyai, cu licența pe tehnologii AI, și un master în sisteme distribuite.",
+      "La Jumbo, în Olanda, am lucrat pe retail online și m-am specializat în comerț electronic la scară mare.",
+      "Am pornit Vendy Stack în 2023, ca platforma pe care comercianții mari nu o găseau: fără plugin-uri, întreținută de cine a scris-o.",
+    ],
+    facts: ["15 ani de experiență", "Licență pe tehnologii AI", "Retail online la Jumbo, Olanda", "Babeș-Bolyai, Cluj"],
+    photoAlt: "Ioana Dinu, fondatoarea Vendy Stack",
+    article: {
+      text: "Citește interviul de pe start-up.ro",
+      href: "https://start-up.ro/de-la-stocurile-jumbo-la-propriul-startup-cum-a-construit-ioana-dinu-platforma-de-e-commerce-vidgo/",
+    },
+    more: { text: "Mai multe despre mine", href: "/despre" },
   },
   portfolio: {
     eyebrow: "Portofoliu",
-    title: "Magazine care rulează pe **VidGo**.",
-    description: "Deschide-le și folosește-le ca un cumpărător obișnuit: caută, filtrează, adaugă în coș.",
+    title: "Magazine care rulează pe **Vendy Stack**.",
+    description: "Deschide-le și folosește-le ca un cumpărător obișnuit.",
     items: [
       {
         kind: "Magazin în funcțiune",
@@ -156,43 +169,18 @@ export const home: HomeContent = {
       },
     ],
     comingSoon: {
-      kind: "În curând",
+      kind: "Magazin în lucru",
       title: "Migrăm și lansăm în curând noul optimac.ro.",
       logoAlt: "optiMac",
     },
+    inProgress: { kind: "Magazin în funcțiune", title: "Noul magazin online PI Medical este live.", name: "PI Medical" },
+    preview: "Vezi magazinul în lucru",
+    current: "Magazinul actual",
     open: "Deschide",
     quote:
       "„E atât de rapidă că nu apuc să clipesc. Fac sute de actualizări de produse în sub o secundă. Migrarea a fost simplă: clienții vechi au fost mutați fără să observe nimic. Am o tehnologie care îmi permite să cresc la nivelul catalogului meu. E ca și cum ai avea propria platformă, cu sprijin tehnic real în spate.”",
     quoteName: "Elena Săulescu",
     quoteAlt: "Elena Săulescu, biotu.ro",
-  },
-  steps: {
-    eyebrow: "Cum ajungi live",
-    title: "Cloud-ul tău. Magazinul pornit în **5 minute**.",
-    description:
-      "Aplicația se instalează automat pe un VPS din contul furnizorului ales și pornește în cinci minute. Infrastructura ta, datele tale. Migrarea propriu-zisă are patru pași.",
-    items: [
-      {
-        n: "1",
-        title: "Evaluăm",
-        body: "Ne uităm împreună la magazinul actual, la catalog și la fluxurile de lucru. Stabilim ce se mută și ce se îmbunătățește.",
-      },
-      {
-        n: "2",
-        title: "Construim",
-        body: "Noul magazin primește brandul tău, produsele, comenzile și clienții importați. Cel vechi vinde în continuare.",
-      },
-      {
-        n: "3",
-        title: "Testăm",
-        body: "Verifici totul pe un link privat: checkout, plăți, facturi, emailuri. Nimic nu intră live până nu merge.",
-      },
-      {
-        n: "4",
-        title: "Migrăm",
-        body: "Mutăm domeniul cu redirecționările pregătite. Pozițiile din Google și conturile clienților se păstrează.",
-      },
-    ],
   },
   partners: {
     eyebrow: "Integrări și parteneri",
@@ -205,27 +193,27 @@ export const home: HomeContent = {
       {
         title: "Disivo",
         tag: "Serviciu extra: prețuri optimizate față de concurență",
-        body: "Prețuri dinamice pentru cataloage mari: monitorizarea concurenței, reguli de marjă și strategie de preț cu AI. Ofertă de reseller pentru clienții VidGo.",
+        body: "Prețuri dinamice pentru cataloage mari: monitorizarea concurenței, reguli de marjă și strategie de preț cu AI. Ofertă de reseller pentru clienții Vendy Stack.",
       },
       {
-        title: "Dyver.AI",
-        body: "Transformă datele de furnizor și de catalog din orice sursă în listări corecte, optimizate SEO, pentru orice canal.",
+        title: "TiD iT®",
+        href: "https://tid.it.com/",
+        tag: "Serviciu extra: securitate cibernetică",
+        body: "TiD iT® este o firmă de Securitate iT care protejează firmele mici și familiile pe 5 straturi: rețea, dispozitive, utilizatori, control parental avansat și backup.",
       },
       {
         title: "Cyber Micro Services",
         tag: "Serviciu extra: publicarea aplicației mobile",
-        body: "Publicarea de aplicații mobile: magazinul VidGo ajunge și ca aplicație pe telefon.",
+        body: "Publicarea de aplicații mobile: magazinul Vendy Stack ajunge și ca aplicație pe telefon.",
       },
     ],
     note: {
-      text: "Agenție sau dezvoltator? Aduci clientul, VidGo livrează platforma, iar tu încasezi un procent recurent din abonamentul fiecărui magazin adus.",
+      text: "Agenție sau dezvoltator? Aduci clientul, Vendy Stack livrează platforma, iar tu încasezi un procent recurent din abonamentul fiecărui magazin adus.",
       link: "Hai să vorbim",
       href: "/contact",
       after: ".",
     },
   },
-  isolation:
-    "Fiecare magazin rulează izolat, pe serverul lui, cu token-urile criptate în repaus, cu certificate și backup-uri automate. Un incident la un magazin nu ajunge la altul.",
   blog: {
     eyebrow: "Din blog",
     title: "Ce am învățat construind magazine rapide.",

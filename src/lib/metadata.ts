@@ -22,9 +22,9 @@ export function openGraphFor(locale: Locale, roPath: string, title: string, desc
     type: "website",
     locale: ogLocale[locale],
     url: localePath(locale, roPath),
-    siteName: "VidGo Technologies",
+    siteName: "Vendy Stack",
     title,
     description,
-    images: [{ url: "/assets/og-image.jpg", width: 1200, height: 630, alt: "VidGo Technologies" }],
+    images: [{ url: "/assets/og-image.jpg", width: 1200, height: 630, alt: "Vendy Stack" }],
   };
 }

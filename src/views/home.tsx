@@ -2,7 +2,25 @@ import { PressCards } from "@/components/press-cards";
 import { LatestPosts } from "@/components/latest-posts";
 import { Fragment } from "react";
 import Link from "next/link";
-import { ArrowRightIcon, BoxesIcon, CalendarClockIcon, CheckIcon, ClipboardCheckIcon, FileTextIcon, GaugeIcon, HammerIcon, LockKeyholeIcon, PlugZapIcon, RocketIcon, SearchCheckIcon, SearchIcon, ServerIcon, ShieldAlertIcon, TruckIcon } from "lucide-react";
+import {
+  ActivityIcon,
+  ArrowRightIcon,
+  ArrowUpIcon,
+  ArrowUpRightIcon,
+  CalendarClockIcon,
+  CheckIcon,
+  CpuIcon,
+  GaugeIcon,
+  MailIcon,
+  MegaphoneIcon,
+  PaletteIcon,
+  PlugZapIcon,
+  ServerIcon,
+  ShieldCheckIcon,
+  ShoppingCartIcon,
+  SparklesIcon,
+  WalletIcon,
+} from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site-header";
@@ -10,14 +28,17 @@ import { SiteFooter } from "@/components/site-footer";
 import { SectionHeading } from "@/components/section-heading";
 import { CtaSection } from "@/components/cta-section";
 import { Highlight } from "@/components/highlight";
-import { PositioningStack } from "@/components/positioning-stack";
+import { GrowthChart } from "@/components/growth-chart";
+import { LiveTracking } from "@/components/live-tracking";
+import { RelaxFigure } from "@/components/relax-figure";
+import { Reveal } from "@/components/reveal";
+import { FlowWheel } from "@/components/flow-wheel";
+import { TangleCompare } from "@/components/tangle-compare";
 import { AuroraBackground } from "@/components/velora/aurora-background";
-import { BentoCard, BentoGrid } from "@/components/velora/bento-grid";
 import { BlurFade } from "@/components/velora/blur-fade";
-import { BorderBeam } from "@/components/velora/border-beam";
-import { DotPattern, GridPattern } from "@/components/velora/grid-pattern";
 import { Marquee } from "@/components/velora/marquee";
-import { NumberTicker } from "@/components/velora/number-ticker";
+import { BorderBeam } from "@/components/velora/border-beam";
+import { GridPattern } from "@/components/velora/grid-pattern";
 import { ScrollProgress } from "@/components/velora/scroll-progress";
 import { SpotlightCard } from "@/components/velora/spotlight-card";
 import { getContent, localePath, startUrl, type Locale } from "@/lib/i18n";
@@ -28,25 +49,38 @@ const RO_PATH = "/";
 
 const portfolioUrls = [siteConfig.reference, siteConfig.demo100k];
 
-const stepIcons = [
-  <SearchCheckIcon key="assess" className="size-6" />,
-  <HammerIcon key="build" className="size-6" />,
-  <ClipboardCheckIcon key="test" className="size-6" />,
-  <RocketIcon key="migrate" className="size-6" />,
+const serviceIcons = [
+  <ShoppingCartIcon key="platform" className="size-6" />,
+  <PaletteIcon key="design" className="size-6" />,
+  <MegaphoneIcon key="marketing" className="size-6" />,
+  <PlugZapIcon key="integrations" className="size-6" />,
 ];
 
-const bentoIcons = [<SearchIcon key="seo" />, <FileTextIcon key="invoicing" />, <BoxesIcon key="catalog" />, <TruckIcon key="orders" />];
-const bentoSpans = ["", "", "", ""];
+const pillarIcons = [
+  <GaugeIcon key="speed" className="size-6" />,
+  <CpuIcon key="tech" className="size-6" />,
+  <ShieldCheckIcon key="security" className="size-6" />,
+  <ServerIcon key="servers" className="size-6" />,
+];
+
+const marketingIcons = [
+  <MegaphoneIcon key="pixels" className="size-6" />,
+  <ActivityIcon key="tracking" className="size-6" />,
+  <SparklesIcon key="modern" className="size-6" />,
+  <MailIcon key="emails" className="size-6" />,
+];
 
 const partnerIcons = [
   <PlugZapIcon key="platform" className="size-6" />,
   <img key="disivo" src="/assets/partners/disivo.webp" alt="Disivo" width={96} height={24} loading="lazy" className="box-content h-6 w-auto rounded-md dark:bg-white dark:px-2 dark:py-1" />,
-  <img key="dyver" src="/assets/partners/dyver.webp" alt="Dyver.AI" width={96} height={24} loading="lazy" className="box-content h-6 w-auto rounded-md bg-[#0E1220] px-2 py-1 dark:bg-transparent dark:p-0" />,
+  <img key="tid" src="/assets/partners/tid-it.svg" alt="TiD iT" width={122} height={40} loading="lazy" className="box-content h-10 w-auto rounded-md bg-[#0E1220] px-3 py-2 dark:bg-transparent dark:p-0" />,
   <Fragment key="cybermicro">
-    <img src="/assets/partners/cybermicro-light.jpg" alt="Cyber Micro Services" width={473} height={377} loading="lazy" className="h-20 w-auto rounded-md dark:hidden" />
-    <img src="/assets/partners/cybermicro-dark.png" alt="Cyber Micro Services" width={946} height={754} loading="lazy" className="hidden h-20 w-auto dark:block" />
+    <img src="/assets/partners/cybermicro-light.jpg" alt="Cyber Micro Services" width={473} height={377} loading="lazy" className="h-16 w-auto rounded-md dark:hidden" />
+    <img src="/assets/partners/cybermicro-dark.png" alt="Cyber Micro Services" width={946} height={754} loading="lazy" className="hidden h-16 w-auto dark:block" />
   </Fragment>,
 ];
+
+const PAGESPEED_URL = "https://pagespeed.web.dev/analysis?url=https%3A%2F%2Feshop-tech.app%2F&form_factor=mobile";
 
 export function HomeView({ locale }: { locale: Locale }) {
   const t = getContent(locale).home;
@@ -54,6 +88,9 @@ export function HomeView({ locale }: { locale: Locale }) {
 
   return (
     <main id="main-content" className="site-page relative">
+      <noscript>
+        <style>{".reveal{opacity:1!important;transform:none!important}"}</style>
+      </noscript>
       <ScrollProgress />
       <SiteHeader locale={locale} roPath={RO_PATH} />
 
@@ -67,40 +104,39 @@ export function HomeView({ locale }: { locale: Locale }) {
         />
         <div className="hero-grid relative mx-auto max-w-6xl px-4 lg:px-8">
           <div className="hero-content">
-          <BlurFade delay={0} direction="down">
-            <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/60 px-4 py-1.5 text-sm backdrop-blur">
-              <ServerIcon className="size-3.5 text-primary" />
-              <span className="font-medium">{t.badge}</span>
-            </span>
-          </BlurFade>
+            <BlurFade delay={0} direction="down">
+              <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/60 px-4 py-1.5 text-sm backdrop-blur">
+                <span className="flex size-5 items-center justify-center rounded-full bg-go text-go-foreground">
+                  <ArrowUpIcon className="size-3.5" />
+                </span>
+                <span className="font-medium">{t.badge}</span>
+              </span>
+            </BlurFade>
 
-          <h1 className="hero-title mt-6 font-semibold tracking-tight text-balance">
-            {t.headline}
-            <span className="mt-2 block text-primary">{t.typewriter[0]}</span>
-          </h1>
+            <h1 className="hero-title mt-6 font-semibold tracking-tight text-balance">
+              <Highlight text={t.headline} />
+            </h1>
 
-          <BlurFade delay={0.35}>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground text-pretty">{t.intro}</p>
-            <p className="mt-4 max-w-2xl text-lg text-muted-foreground text-pretty">{t.introAi}</p>
-          </BlurFade>
+            <BlurFade delay={0.35}>
+              <p className="mt-5 max-w-xl text-lg text-muted-foreground text-pretty">{t.subline}</p>
+            </BlurFade>
 
-          <BlurFade delay={0.5}>
-            <div className="mt-8 flex flex-wrap items-center justify-start gap-4">
-              <Button size="lg" className="bg-go text-go-foreground hover:bg-go/90" asChild>
-                <a href={startUrl(locale)} rel="noopener" target="_blank">
-                  <CalendarClockIcon />
-                  {t.bookDemo}
-                </a>
-              </Button>
-              <Button variant="ghost" size="lg" asChild>
-                <Link href={t.seePlatform.href}>
-                  {t.seePlatform.text}
-                  <ArrowRightIcon />
-                </Link>
-              </Button>
-            </div>
-          </BlurFade>
-
+            <BlurFade delay={0.5}>
+              <div className="mt-8 flex flex-wrap items-center justify-start gap-4">
+                <Button size="lg" className="bg-go text-go-foreground hover:bg-go/90" asChild>
+                  <a href={startUrl(locale)} rel="noopener" target="_blank">
+                    <CalendarClockIcon />
+                    {t.bookDemo}
+                  </a>
+                </Button>
+                <Button variant="ghost" size="lg" asChild>
+                  <Link href={t.seePlatform.href}>
+                    {t.seePlatform.text}
+                    <ArrowRightIcon />
+                  </Link>
+                </Button>
+              </div>
+            </BlurFade>
           </div>
           <BlurFade className="hero-visual" delay={0.15} offset={16}>
             <div className="relative mx-auto w-full">
@@ -122,183 +158,206 @@ export function HomeView({ locale }: { locale: Locale }) {
           </BlurFade>
 
           <div className="hero-stats grid grid-cols-2 gap-6 lg:grid-cols-4">
-            {t.stats.map((stat, i) => (
-              <BlurFade key={stat.label} delay={i * 0.1}>
+            {t.metrics.map((metric, i) => (
+              <Reveal key={metric.label} delay={300 + i * 280}>
                 <div className="flex flex-col gap-1">
-                  <span className="font-display text-3xl font-bold tracking-tight lg:text-4xl">
-                    <NumberTicker value={stat.value} suffix={stat.suffix} />
-                  </span>
-                  <span className="text-base text-muted-foreground">{stat.label}</span>
+                  <span className="font-display text-3xl font-bold tracking-tight lg:text-4xl">{metric.value}</span>
+                  <span className="text-base text-muted-foreground">{metric.label}</span>
                 </div>
-              </BlurFade>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Stack marquee */}
-      <section className="border-y border-border/40 py-10">
+      {/* Main services */}
+      <section className="border-y border-border/40 py-10 lg:py-12" aria-labelledby="main-services">
         <div className="mx-auto max-w-6xl px-4 lg:px-8">
-          <p className="mb-6 text-center text-base text-muted-foreground">{t.stackTitle}</p>
-          <Marquee pauseOnHover className="[--duration:32s]">
-            {t.stack.map((item) => (
-              <span
-                key={item}
-                className="mx-8 font-display text-base font-bold tracking-wide text-muted-foreground/60 transition-colors hover:text-foreground"
-              >
-                {item}
-              </span>
+          <h2 id="main-services" className="text-center font-display text-xs font-bold uppercase tracking-[0.2em] text-primary">
+            {stripDiacritics(t.services.title)}
+          </h2>
+          <Reveal from="up" delay={100}>
+            <p className="home-title mt-3 text-center font-semibold tracking-tight text-balance text-[#B84300] dark:text-[#FD873E]">
+              {t.services.subtitle}
+            </p>
+          </Reveal>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {t.services.items.map((item, i) => (
+              <li key={item}>
+                <Reveal delay={350 + i * 200} className="h-full">
+                  <div className="flex h-full items-center gap-4 rounded-2xl border bg-card p-5">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">{serviceIcons[i]}</span>
+                    <span className="text-lg font-semibold leading-snug text-balance">{item}</span>
+                  </div>
+                </Reveal>
+              </li>
             ))}
-          </Marquee>
+          </ul>
         </div>
       </section>
 
-      {/* Where we stand */}
-      <section className="relative section-space">
-        <div className="positioning-layout mx-auto max-w-6xl px-4 lg:px-8">
-          <SectionHeading eyebrow={t.positioning.eyebrow} title={<Highlight text={t.positioning.title} />} />
-          <PositioningStack content={t.positioning} />
-        </div>
-      </section>
-
-      {/* Why not a plugin-based store */}
-      <section className="relative section-space">
-        <div className="mx-auto max-w-6xl px-4 lg:px-8">
-          <SectionHeading eyebrow={t.why.eyebrow} title={<Highlight text={t.why.title} />} description={t.why.description} />
-          <div className="mt-10 lg:mt-12 grid gap-6 lg:grid-cols-2">
-            <BlurFade>
-              <SpotlightCard className="why-card h-full p-8">
-                <div className="mb-4 w-fit rounded-xl bg-primary/10 p-3 text-primary">
-                  <GaugeIcon className="size-6" />
-                </div>
-                <h3 className="text-xl font-semibold">{t.why.speed.title}</h3>
-                <p className="mt-3 text-muted-foreground">{t.why.speed.p1}</p>
-                <p className="mt-3 text-muted-foreground">{t.why.speed.p2}</p>
-                <a
-                  href="https://www.searchenginejournal.com/why-woocommerce-slows-down-how-to-fix-it-with-the-right-server-stack-spa/553432/"
-                  rel="noopener nofollow"
-                  target="_blank"
-                  className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
-                >
-                  {t.why.speed.link}
-                  <ArrowRightIcon className="size-3.5" />
-                </a>
-              </SpotlightCard>
-            </BlurFade>
-            <BlurFade delay={0.12}>
-              <SpotlightCard className="why-card h-full p-8">
-                <div className="mb-4 w-fit rounded-xl bg-primary/10 p-3 text-primary">
-                  <ShieldAlertIcon className="size-6" />
-                </div>
-                <h3 className="text-xl font-semibold">{t.why.doors.title}</h3>
-                <ul className="mt-3 space-y-3 text-muted-foreground">
-                  {t.why.doors.items.map((item) => (
-                    <li key={item.body}>
-                      <strong className="text-foreground">{item.when}</strong> {item.body}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-3 text-muted-foreground">{t.why.doors.body}</p>
-                <Link href={t.why.doors.link.href} className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
-                  {t.why.doors.link.text}
-                  <ArrowRightIcon className="size-3.5" />
-                </Link>
-              </SpotlightCard>
-            </BlurFade>
+      {/* Pricing band */}
+      <section className="band-orange text-foreground">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-10 text-center sm:flex-row sm:justify-center sm:text-left lg:px-8 lg:py-12">
+          <span className="flex size-14 shrink-0 items-center justify-center rounded-full bg-[#0E1220] text-white">
+            <WalletIcon className="size-7" />
+          </span>
+          <div>
+            <h2 className="home-title font-semibold tracking-tight text-balance">{t.pricing.title}</h2>
+            <p className="mt-1 text-lg text-muted-foreground">{t.pricing.body}</p>
           </div>
         </div>
       </section>
 
-      {/* Bento: what the platform does */}
+      {/* Technology and integrations */}
+      <section className="border-b border-border/40 py-10">
+        <div className="mx-auto max-w-6xl space-y-8 px-4 lg:px-8">
+          <div>
+            <p className="mb-5 text-center text-base text-muted-foreground">{t.stack.techTitle}</p>
+            <Marquee pauseOnHover className="[--duration:34s]">
+              {t.stack.tech.map((item) => (
+                <span key={item} className="tech-word mx-8 text-muted-foreground/70 transition-colors hover:text-foreground">
+                  {item}
+                </span>
+              ))}
+            </Marquee>
+          </div>
+          <div>
+            <p className="mb-5 text-center text-base text-muted-foreground">{t.stack.integrationsTitle}</p>
+            <Marquee reverse pauseOnHover className="[--duration:34s]">
+              {t.stack.integrations.map((item) => (
+                <span key={item} className="tech-word mx-8 text-muted-foreground/70 transition-colors hover:text-foreground">
+                  {item}
+                </span>
+              ))}
+            </Marquee>
+          </div>
+        </div>
+      </section>
+
+      {/* Performance */}
       <section id={localePath(locale, "/#platforma").split("#")[1]} className="relative section-space">
         <div className="mx-auto max-w-6xl px-4 lg:px-8">
-          <SectionHeading className="platform-summary-heading" eyebrow={t.bento.eyebrow} title={<Highlight text={t.bento.title} />} description={t.bento.description} />
-          <BlurFade delay={0.15}>
-            <BentoGrid className="mt-10 lg:mt-12">
-              {t.bento.cards.map((card, i) => (
-                <BentoCard
-                  key={card.name}
-                  name={card.name}
-                  description={card.description}
-                  className={bentoSpans[i]}
-                  icon={bentoIcons[i]}
-                  href={card.href}
-                  cta={card.cta}
-                  points={card.points}
-                  background={
-                    i === 0 ? (
-                      <div className="absolute inset-0">
-                        <DotPattern className="[mask-image:radial-gradient(ellipse_at_top_right,black,transparent_70%)]" />
-                      </div>
-                    ) : undefined
-                  }
-                />
+          <SectionHeading eyebrow={t.pillars.eyebrow} title={<Highlight text={t.pillars.title} />} />
+          <div className="mt-10 grid items-center gap-10 lg:mt-12 lg:grid-cols-2 lg:gap-14">
+            <BlurFade direction="right">
+              <GrowthChart value={t.pillars.chart.value} label={t.pillars.chart.label} caption={t.pillars.chart.caption} />
+            </BlurFade>
+            <ul className="space-y-6">
+              {t.pillars.items.map((item, i) => (
+                <BlurFade key={item.title} delay={i * 0.08}>
+                  <li className="flex gap-4">
+                    <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">{pillarIcons[i]}</span>
+                    <div>
+                      <h3 className="text-lg font-semibold text-balance">{item.title}</h3>
+                      <p className="mt-1 text-muted-foreground">{item.body}</p>
+                      {i === 0 ? (
+                        <a href={PAGESPEED_URL} rel="noopener" target="_blank" className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+                          {t.pillars.verify}
+                          <ArrowUpRightIcon className="size-3.5" />
+                        </a>
+                      ) : null}
+                    </div>
+                  </li>
+                </BlurFade>
               ))}
-            </BentoGrid>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Marketing */}
+      <section className="relative section-space border-t border-border/40">
+        <div className="mx-auto max-w-6xl px-4 lg:px-8">
+          <SectionHeading eyebrow={t.marketing.eyebrow} title={<Highlight text={t.marketing.title} />} />
+          <div className="mt-10 grid items-stretch gap-10 lg:mt-12 lg:grid-cols-2 lg:gap-14">
+            <ul className="space-y-6">
+              {t.marketing.items.map((item, i) => (
+                <Reveal key={item.title} from="top" delay={i * 350}>
+                  <li className="flex gap-4">
+                    <span className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">{marketingIcons[i]}</span>
+                    <div>
+                      <h3 className="text-lg font-semibold text-balance">{item.title}</h3>
+                      {item.body ? <p className="mt-1 text-muted-foreground">{item.body}</p> : null}
+                      {item.chips ? (
+                        <ul className="mt-3 flex flex-wrap gap-2">
+                          {item.chips.map((chip) => (
+                            <li key={chip} className="rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-sm font-medium">
+                              {chip}
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
+                    </div>
+                  </li>
+                </Reveal>
+              ))}
+            </ul>
+            <Reveal from="top" delay={1400} className="h-full">
+              <LiveTracking {...t.marketing.live} />
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Order flow */}
+      <section className="section-bright section-space">
+        <div className="mx-auto max-w-6xl px-4 lg:px-8">
+          <SectionHeading eyebrow={t.flow.eyebrow} title={<Highlight text={t.flow.title} />} description={t.flow.description} />
+          <BlurFade delay={0.1}>
+            <div className="mt-4 md:mt-0">
+              <FlowWheel
+                center={t.flow.center}
+                forwardLabel={t.flow.forwardLabel}
+                returnLabel={t.flow.returnLabel}
+                forward={t.flow.forward}
+                back={t.flow.back}
+                note={t.flow.note}
+              />
+            </div>
           </BlurFade>
         </div>
       </section>
 
-      {/* Measured */}
-      <section className="measured-section section-bright section-space">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-2 lg:gap-20 lg:px-8">
-          <BlurFade direction="right">
-            <div className="measured-copy">
-              <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                {stripDiacritics(t.measured.eyebrow)}
-              </span>
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance lg:text-4xl">
-                <Highlight text={t.measured.title} />
-              </h2>
-              <p className="mt-4 text-muted-foreground">{t.measured.body}</p>
-              <ul className="mt-6 space-y-3 text-sm">
-                {t.measured.items.map((item) => (
-                  <li key={item} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
-                      <CheckIcon className="size-3" />
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
+      {/* No complexity */}
+      <section className="relative section-space">
+        <div className="mx-auto max-w-6xl px-4 lg:px-8">
+          <SectionHeading className="title-lines" eyebrow={t.simple.eyebrow} title={<Highlight text={t.simple.title} />} description={t.simple.description} />
+          <BlurFade delay={0.1}>
+            <div className="mt-10 lg:mt-12">
+              <TangleCompare tangle={t.simple.tangle} clean={t.simple.clean} nodes={t.simple.nodes} />
+            </div>
+          </BlurFade>
+        </div>
+      </section>
 
-            </div>
+      {/* Migration */}
+      <section className="section-bright section-space">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-2 lg:gap-14 lg:px-8">
+          <BlurFade direction="right">
+            <RelaxFigure label={t.migration.figureAlt} />
           </BlurFade>
-          <BlurFade direction="left" delay={0.15}>
-            <div className="measured-scores grid grid-cols-2 gap-4">
-              {t.measured.scores.map((item) => (
-                <div key={item.label} className="score-card">
-                  <div className="rounded-2xl border bg-card p-6 text-center">
-                    <span className="font-sans text-5xl font-semibold text-go-foreground dark:text-foreground">
-                      <NumberTicker value={item.score} />
+          <div>
+            <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-primary">{stripDiacritics(t.migration.eyebrow)}</span>
+            <h2 className="home-title mt-3 font-semibold tracking-tight text-balance">
+              <Highlight text={t.migration.title} />
+            </h2>
+            <ul className="mt-8 space-y-6">
+              {t.migration.items.map((item, i) => (
+                <BlurFade key={item.title} delay={i * 0.08}>
+                  <li className="flex gap-4">
+                    <span className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+                      <CheckIcon className="size-4" />
                     </span>
-                    <p className="mt-2 text-base text-muted-foreground">{item.label}</p>
-                    <div className="mx-auto mt-4 h-1.5 w-full overflow-hidden rounded-full bg-muted">
-                      <div className="h-full rounded-full bg-go" style={{ width: `${item.score}%` }} />
+                    <div>
+                      <h3 className="text-lg font-semibold">{item.title}</h3>
+                      <p className="mt-1 text-muted-foreground">{item.body}</p>
                     </div>
-                  </div>
-                </div>
+                  </li>
+                </BlurFade>
               ))}
-              <p className="col-span-2 text-center text-xs text-muted-foreground">{t.measured.caption}</p>
-            </div>
-          </BlurFade>
-              <div className="measured-actions measured-actions-wide">
-                <Button variant="outline" asChild>
-                  <a
-                    href="https://pagespeed.web.dev/analysis/https-biotu-ro/rfm4j5d5sj?form_factor=mobile"
-                    rel="noopener"
-                    target="_blank"
-                  >
-                    {t.measured.pagespeed}
-                  </a>
-                </Button>
-                <Button variant="outline" asChild>
-                  <a href={siteConfig.demo100k} rel="noopener" target="_blank">
-                    {t.measured.demo}
-                    <ArrowRightIcon />
-                  </a>
-                </Button>
-              </div>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -313,7 +372,7 @@ export function HomeView({ locale }: { locale: Locale }) {
                   <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-primary">
                     {stripDiacritics(item.kind)}
                   </span>
-                  <h3 className="mt-3 text-2xl font-semibold">{item.name}</h3>
+                  <h3 className="mt-3 text-xl font-semibold">{item.name}</h3>
                   <p className="mt-3 flex-1 text-muted-foreground">{item.body}</p>
                   <ul className="mt-6 flex flex-wrap gap-2 text-xs">
                     {item.facts.map((fact) => (
@@ -335,31 +394,69 @@ export function HomeView({ locale }: { locale: Locale }) {
             ))}
           </div>
           <BlurFade delay={0.2}>
-            <a
-              href="https://optimac.ro"
-              rel="noopener"
-              target="_blank"
-              className="group mt-6 flex flex-col gap-6 rounded-2xl border border-[#64B846]/40 bg-[#F7F4EE] p-8 text-[#1E1E1E] transition-colors hover:border-[#64B846] md:flex-row md:items-center md:justify-between lg:p-10"
-            >
-              <div>
-                <span className="inline-flex items-center gap-2 rounded-full bg-[#64B846]/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#3F8A28]">
-                  <span className="relative flex size-2">
-                    <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#64B846] opacity-75" />
-                    <span className="relative inline-flex size-2 rounded-full bg-[#64B846]" />
+            <div className="mt-6 grid gap-6 md:grid-cols-2">
+              <div className="flex flex-col justify-between gap-8 rounded-2xl border border-[#64B846]/40 bg-[#F7F4EE] p-8 text-[#1E1E1E]">
+                <div>
+                  <span className="inline-flex items-center gap-2 rounded-full bg-[#64B846]/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#2F7420]">
+                    <span className="relative flex size-2">
+                      <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#64B846] opacity-75" />
+                      <span className="relative inline-flex size-2 rounded-full bg-[#64B846]" />
+                    </span>
+                    {t.portfolio.comingSoon.kind}
                   </span>
-                  {t.portfolio.comingSoon.kind}
-                </span>
-                <h3 className="mt-4 font-serif text-2xl leading-snug text-balance lg:text-3xl">{t.portfolio.comingSoon.title}</h3>
+                  <h3 className="mt-4 font-semibold text-xl leading-snug text-balance">{t.portfolio.comingSoon.title}</h3>
+                </div>
+                <div>
+                  <div className="flex h-10 items-center"><img src="/assets/optimac-logo.png" alt={t.portfolio.comingSoon.logoAlt} width={213} height={44} loading="lazy" className="h-9 w-auto" /></div>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    <a
+                      href="https://optimac.ro"
+                      rel="noopener"
+                      target="_blank"
+                      className="inline-flex items-center gap-1 rounded-full border border-[#64B846]/60 px-4 py-2 text-sm font-semibold text-[#2F7420] transition-colors hover:bg-black/5"
+                    >
+                      {t.portfolio.current}
+                      <ArrowUpRightIcon className="size-4" />
+                    </a>
+                    <a
+                      href="https://optimac-qngg.vidgotech.com/"
+                      rel="noopener"
+                      target="_blank"
+                      className="inline-flex items-center gap-1 rounded-full bg-[#2F7420] px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                    >
+                      {t.portfolio.preview}
+                      <ArrowUpRightIcon className="size-4" />
+                    </a>
+                  </div>
+                </div>
               </div>
-              <img
-                src="/assets/optimac-logo.png"
-                alt={t.portfolio.comingSoon.logoAlt}
-                width={213}
-                height={44}
-                loading="lazy"
-                className="h-9 w-auto shrink-0 transition-transform group-hover:scale-105 lg:h-11"
-              />
-            </a>
+              <div className="flex flex-col justify-between gap-8 rounded-2xl border border-[#174B9A]/30 bg-white p-8 text-[#0E1220]">
+                <div>
+                  <span className="inline-flex items-center gap-2 rounded-full bg-[#174B9A]/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#174B9A]">
+                    <span className="relative flex size-2">
+                      <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#174B9A] opacity-75" />
+                      <span className="relative inline-flex size-2 rounded-full bg-[#174B9A]" />
+                    </span>
+                    {t.portfolio.inProgress.kind}
+                  </span>
+                  <h3 className="mt-4 font-semibold text-xl leading-snug text-balance">{t.portfolio.inProgress.title}</h3>
+                </div>
+                <div>
+                  <div className="flex h-10 items-center"><span className="text-xl font-bold tracking-tight text-[#174B9A]">{t.portfolio.inProgress.name}</span></div>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    <a
+                      href="https://pimedical.ro"
+                      rel="noopener"
+                      target="_blank"
+                      className="inline-flex items-center gap-1 rounded-full bg-[#174B9A] px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                    >
+                      {t.portfolio.open} pimedical.ro
+                      <ArrowUpRightIcon className="size-4" />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
           </BlurFade>
           <BlurFade delay={0.25}>
             <figure className="relative mt-6 overflow-hidden rounded-2xl border bg-card p-8 lg:p-10">
@@ -386,23 +483,62 @@ export function HomeView({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      {/* How it works */}
+      {/* Founder */}
       <section className="section-bright section-space">
-        <div className="mx-auto max-w-6xl px-4 lg:px-8">
-          <SectionHeading eyebrow={t.steps.eyebrow} title={<Highlight text={t.steps.title} />} description={t.steps.description} />
-          <div className="mt-10 lg:mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {t.steps.items.map((step, i) => (
-              <BlurFade key={step.n} delay={i * 0.1}>
-                <div className="h-full rounded-2xl border bg-card p-6">
-                  <div className="flex items-center justify-between">
-                    <span className="font-display text-3xl font-bold text-primary">{step.n}</span>
-                    <span className="flex size-11 items-center justify-center rounded-xl bg-primary/10 text-primary" aria-hidden>{stepIcons[i]}</span>
-                  </div>
-                  <h3 className="mt-3 text-lg font-semibold">{step.title}</h3>
-                  <p className="mt-2 text-base text-muted-foreground">{step.body}</p>
-                </div>
-              </BlurFade>
-            ))}
+        <div className="mx-auto grid max-w-6xl items-stretch gap-10 px-4 md:grid-cols-[minmax(0,20rem)_1fr] lg:gap-16 lg:px-8">
+          <Reveal from="top" className="md:relative md:min-h-full">
+            <img
+              src="/assets/ioana-web.jpg"
+              alt={t.founder.photoAlt}
+              width={600}
+              height={600}
+              loading="lazy"
+              className="mx-auto aspect-square w-full max-w-[18rem] rounded-3xl object-cover object-top shadow-lg md:absolute md:inset-0 md:aspect-auto md:h-full md:max-w-none"
+            />
+          </Reveal>
+          <div>
+            <Reveal from="top" delay={80}>
+              <span className="font-display text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                {stripDiacritics(t.founder.eyebrow)}
+              </span>
+              <h2 className="home-title mt-3 font-semibold tracking-tight">{t.founder.name}</h2>
+              <p className="mt-1 text-muted-foreground">{t.founder.role}</p>
+            </Reveal>
+            <Reveal from="top" delay={160}>
+              <p className="mt-5 border-l-4 border-[#FD6208] pl-4 text-xl font-semibold leading-snug text-balance">{t.founder.lead}</p>
+            </Reveal>
+            <div className="mt-5 space-y-3 text-pretty">
+              {t.founder.body.map((p, i) => (
+                <Reveal key={p} from="top" delay={240 + i * 80}>
+                  <p>{p}</p>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal from="top" delay={240 + t.founder.body.length * 80}>
+              <ul className="mt-6 flex flex-wrap gap-2 text-sm">
+                {t.founder.facts.map((fact) => (
+                  <li key={fact} className="rounded-full border bg-card px-3 py-1 font-medium">
+                    {fact}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+            <Reveal from="top" delay={320 + t.founder.body.length * 80}>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Button variant="outline" asChild>
+                  <a href={t.founder.article.href} rel="noopener" target="_blank">
+                    {t.founder.article.text}
+                    <ArrowUpRightIcon />
+                  </a>
+                </Button>
+                <Button variant="ghost" asChild>
+                  <Link href={t.founder.more.href}>
+                    {t.founder.more.text}
+                    <ArrowRightIcon />
+                  </Link>
+                </Button>
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -414,17 +550,26 @@ export function HomeView({ locale }: { locale: Locale }) {
           <div className="mt-10 lg:mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {t.partners.cards.map((card, i) => (
               <BlurFade key={card.title} delay={i * 0.12}>
-                <SpotlightCard className="h-full p-8">
-                  <div className="mb-4 flex min-h-12 w-fit items-center rounded-xl bg-primary/10 p-3 text-primary">
-                    {partnerIcons[i]}
+                <SpotlightCard className="flex h-full flex-col p-8">
+                  <div className="mb-5 flex h-24 items-center">
+                    <div className="flex w-fit items-center rounded-xl bg-primary/10 p-3 text-primary">{partnerIcons[i]}</div>
                   </div>
-                  <h3 className="text-lg font-semibold">{card.title}</h3>
+                  <h3 className="text-lg font-semibold">
+                    {card.href ? (
+                      <a href={card.href} rel="noopener" target="_blank" className="inline-flex items-center gap-1 hover:text-primary hover:underline">
+                        {card.title}
+                        <ArrowUpRightIcon className="size-4" />
+                      </a>
+                    ) : (
+                      card.title
+                    )}
+                  </h3>
+                  <p className="mt-2 flex-1 text-base text-muted-foreground">{card.body}</p>
                   {card.tag ? (
-                    <span className="mt-2 inline-block rounded-lg border border-brand-to/40 bg-brand-to/10 px-3 py-1 text-xs font-medium text-brand-to">
+                    <span className="mt-5 block rounded-lg border border-brand-to/40 bg-brand-to/10 px-3 py-2 text-xs font-medium text-brand-to">
                       {card.tag}
                     </span>
                   ) : null}
-                  <p className="mt-2 text-base text-muted-foreground">{card.body}</p>
                 </SpotlightCard>
               </BlurFade>
             ))}
@@ -439,15 +584,6 @@ export function HomeView({ locale }: { locale: Locale }) {
           </BlurFade>
         </div>
       </section>
-
-      <div className="mx-auto max-w-6xl px-4 lg:px-8">
-        <BlurFade>
-          <div className="flex items-center gap-3 rounded-2xl border border-primary/20 bg-primary/5 p-5 text-base text-muted-foreground">
-            <LockKeyholeIcon className="size-5 shrink-0 text-primary" />
-            <span>{t.isolation}</span>
-          </div>
-        </BlurFade>
-      </div>
 
       <section className="section-space" aria-label={getContent(locale).about.press.eyebrow}>
         <div className="mx-auto max-w-6xl px-4 lg:px-8">

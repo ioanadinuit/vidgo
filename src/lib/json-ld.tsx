@@ -18,7 +18,7 @@ export const organizationJsonLd = {
     {
       "@type": "Organization",
       "@id": ORG_ID,
-      name: "VidGo Technologies",
+      name: "Vendy Stack",
       alternateName: siteConfig.name,
       url: siteConfig.url,
       logo: `${siteConfig.url}/assets/favicon-192.png`,
@@ -61,7 +61,7 @@ export function platformJsonLd(locale: Locale) {
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "VidGo",
+    name: "Vendy Stack",
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "E-commerce platform",
     operatingSystem: "Web",

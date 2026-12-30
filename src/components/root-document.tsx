@@ -1,4 +1,4 @@
-import { Inter, JetBrains_Mono, Orbitron } from "next/font/google";
+import { Inter, JetBrains_Mono, Orbitron, Space_Grotesk } from "next/font/google";
 import "@/app/globals.css";
 
 import { ThemeProvider } from "@/components/theme-provider";
@@ -19,6 +19,12 @@ const orbitron = Orbitron({
   weight: ["500", "700", "900"],
 });
 
+// Headings: a geometric face with full Romanian diacritics.
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-title",
+  subsets: ["latin", "latin-ext"],
+});
+
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -34,7 +40,7 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
     <html
       lang={htmlLang[locale]}
       suppressHydrationWarning
-      className={`${inter.variable} ${orbitron.variable} ${jetbrainsMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${orbitron.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <JsonLd data={organizationJsonLd} />

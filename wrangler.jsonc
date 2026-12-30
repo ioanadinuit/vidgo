@@ -1,7 +1,9 @@
 {
   // Cloudflare Workers static-assets config — serves the repo root as the site.
   "name": "vidgo",
-  // worker/index.ts only 301s www + http to https://vidgotech.com and hands
+  // The Worker keeps its original name ("vidgo"): renaming it would create a second
+  // Worker and leave vidgotech.com on the old one, without the redirect.
+  // worker/index.ts 301s every non-canonical host to https://vendystack.com and hands
   // everything else to the assets binding (see the file header).
   "main": "worker/index.ts",
   "compatibility_date": "2026-08-12",
@@ -11,6 +13,16 @@
   // Custom domains — wrangler creates the DNS records and certificates
   // on deploy; no manual dashboard steps needed.
   "routes": [
+    { "pattern": "vendystack.com", "custom_domain": true },
+    { "pattern": "www.vendystack.com", "custom_domain": true },
+    // Sibling domains, redirected to the canonical host by the Worker.
+    { "pattern": "vendystack.ro", "custom_domain": true },
+    { "pattern": "www.vendystack.ro", "custom_domain": true },
+    { "pattern": "vendystack.eu", "custom_domain": true },
+    { "pattern": "www.vendystack.eu", "custom_domain": true },
+    { "pattern": "vendy.ro", "custom_domain": true },
+    { "pattern": "www.vendy.ro", "custom_domain": true },
+    // Former brand: stays attached so old links 301 to the new domain.
     { "pattern": "vidgotech.com", "custom_domain": true },
     { "pattern": "www.vidgotech.com", "custom_domain": true }
   ],

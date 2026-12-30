@@ -429,7 +429,7 @@
 @layer base {
   body { line-height: 1.65; }
   h1, h2, h3 { line-height: 1.18; }
-  h1, h2 { font-family: var(--font-sans), sans-serif; }
+  h1, h2 { font-family: var(--font-title), var(--font-sans), sans-serif; }
   h3 { overflow-wrap: anywhere; }
   :focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
   [id] { scroll-margin-top: 6rem; }
@@ -1064,3 +1064,80 @@ header nav a { white-space: nowrap; }
 .case-study .case-reading li a { display: block; height: 100%; padding: .8rem 1rem; border: 1px solid var(--border); border-radius: .6rem; background: var(--card); font-size: .9rem; font-weight: 600; color: var(--foreground); text-decoration: none; transition: border-color .2s, color .2s; }
 .case-study .case-reading li a:hover { border-color: var(--primary); color: var(--primary); }
 @media(max-width: 640px) { .case-study .case-reading ul { grid-template-columns: 1fr; } }
+
+/* Home: order-flow wheel */
+.flow-wheel-spin { transform-origin: 50px 50px; animation: flow-wheel-spin 28s linear infinite; }
+@keyframes flow-wheel-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .flow-wheel-spin { animation: none; } }
+
+/* Home: growth chart, the arrow climbs when the chart scrolls into view */
+.uptime-chart .growth-line { stroke-dasharray: 1; }
+.growth-wait .growth-line { stroke-dashoffset: 1; }
+.growth-wait .growth-head { opacity: 0; }
+.growth-wait .growth-bars { clip-path: inset(0 100% 0 0); }
+.growth-run .growth-line { animation: growth-draw 2.2s cubic-bezier(.33,1,.68,1) both; }
+.growth-run .growth-bars { animation: growth-bars 2.2s cubic-bezier(.33,1,.68,1) both; }
+.growth-run .growth-head { animation: growth-head .35s ease-out 1.9s both; transform-origin: 420px 70px; }
+@keyframes growth-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes growth-bars { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes growth-head { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+
+/* Home: the person resting during migration moves a little */
+.relax-figure .relax-arm { transform-origin: 168px 134px; animation: relax-sip 5s ease-in-out infinite; }
+.relax-figure .relax-foot { transform-origin: 276px 206px; animation: relax-foot 1.6s ease-in-out infinite; }
+.relax-figure .relax-head { transform-origin: 94px 106px; animation: relax-nod 5s ease-in-out infinite; }
+.relax-figure .relax-sun { transform-origin: 238px 92px; animation: relax-sun 6s ease-in-out infinite; }
+@keyframes relax-sip { 0%, 45%, 100% { transform: rotate(0deg); } 60%, 80% { transform: rotate(-20deg); } }
+@keyframes relax-nod { 0%, 50%, 100% { transform: rotate(0deg); } 62%, 80% { transform: rotate(5deg); } }
+@keyframes relax-foot { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg); } }
+@keyframes relax-sun { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+@media (prefers-reduced-motion: reduce) { .relax-figure * { animation: none !important; } }
+
+/* Home: tangle versus Vendy Stack, one 7s cycle played in sequence: knot, then arrow, then the clean picture */
+.tangle-knot path { transform-origin: 120px 80px; animation: tangle-wobble-a 7s ease-in-out infinite; }
+.tangle-knot path:nth-child(2n) { animation-name: tangle-wobble-b; }
+.tangle-knot circle { opacity: .5; animation: tangle-blink 7s ease-in-out infinite; }
+.tangle-arrow { animation: tangle-point-down 7s ease-in-out infinite; }
+@keyframes tangle-wobble-a { 0%, 34%, 100% { transform: none; } 8%, 24% { transform: rotate(-4deg) scale(.96); } 16% { transform: rotate(4deg) scale(1.05); } }
+@keyframes tangle-wobble-b { 0%, 34%, 100% { transform: none; } 8%, 24% { transform: rotate(4deg) scale(1.04); } 16% { transform: rotate(-4deg) scale(.96); } }
+@keyframes tangle-blink { 0%, 34%, 100% { opacity: .5; } 6%, 18%, 30% { opacity: 1; } 12%, 24% { opacity: .2; } }
+@keyframes tangle-point-down { 0%, 36%, 58%, 100% { transform: none; } 41%, 52% { transform: translateY(10px); } 46% { transform: translateY(-2px); } }
+@keyframes tangle-point-right { 0%, 36%, 58%, 100% { transform: none; } 41%, 52% { transform: translateX(12px); } 46% { transform: translateX(-2px); } }
+@media (min-width: 768px) { .tangle-arrow { animation-name: tangle-point-right; } }
+@media (prefers-reduced-motion: reduce) { .tangle-knot *, .tangle-arrow, .tangle-clean { animation: none !important; } }
+
+/* Home: every section-level title shares the SectionHeading size */
+.home-title { font-size: clamp(1.65rem, 2.5vw, 2.2rem); line-height: 1.22; }
+
+/* Home: integrations hub, data flowing to Vendy Stack */
+.hub-flow { animation: hub-flow 1.8s linear infinite; }
+.hub-ring { transform-origin: 150px 90px; animation: hub-ring 2.6s ease-out infinite; }
+@keyframes hub-flow { to { stroke-dashoffset: -18; } }
+@keyframes hub-ring { from { transform: scale(.75); opacity: .6; } to { transform: scale(1.7); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hub-flow, .hub-ring { animation: none; } }
+
+/* Reveal: content slides in when it scrolls into view */
+.reveal { opacity: 0; transition: opacity .6s ease-out, transform .6s cubic-bezier(.21,.47,.32,.98); }
+.reveal-left { transform: translateX(-32px); }
+.reveal-up { transform: translateY(18px); }
+.reveal-top { transform: translateY(-22px); }
+.reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* Home: technology and integration names in the logo's typeface */
+.tech-word { font-family: var(--font-display), sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+
+/* Section titles set as <p> follow the heading face */
+.home-title { font-family: var(--font-title), var(--font-sans), sans-serif; }
+
+/* Dark text on the light section renders thinner than light text on dark: one step heavier to match */
+.section-bright .section-heading h2, .section-bright .home-title { font-weight: 700; }
+
+.title-lines h2 { white-space: pre-line; }
+
+/* Case study: plain points under a figure, and the three-step thesis under the headline numbers */
+.case-points { display: grid; gap: .5rem; margin-top: 1rem; padding-left: 1.1rem; list-style: disc; font-size: .95rem; line-height: 1.5; }
+.case-points li::marker { color: var(--primary); }
+.case-thesis { margin-bottom: 1.5rem; }
+.case-thesis strong { font-size: clamp(1.2rem, 2vw, 1.6rem); letter-spacing: -.02em; }
+.case-thesis p { font-size: .9rem; }

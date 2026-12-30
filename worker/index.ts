@@ -1,17 +1,22 @@
 /**
- * Canonical-host front door for vidgotech.com.
+ * Canonical-host front door for vendystack.com.
+ *
+ * Every other hostname routed here answers with a 301 to the same path on
+ * https://vendystack.com: the www form, plain http, the sibling domains
+ * (vendystack.ro, vendystack.eu, vendy.ro) and the former brand's domain,
+ * vidgotech.com, whose links and rankings must carry over.
  *
  * The site is static (Next export in `out/`), but the two custom domains and
  * plain http all answered 200 with the same content, so Google saw four
  * copies of every page and kept three as "alternate page with proper
- * canonical". A 301 to https://vidgotech.com consolidates them; everything
+ * canonical". A 301 to https://vendystack.com consolidates them; everything
  * else is served by the assets binding, which still honours `_redirects`.
  */
 interface Env {
   ASSETS: { fetch(request: Request): Promise<Response> };
 }
 
-const CANONICAL_HOST = "vidgotech.com";
+const CANONICAL_HOST = "vendystack.com";
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {

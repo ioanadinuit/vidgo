@@ -68,7 +68,7 @@ export function IntegrationsBeam({ className }: { className?: string }) {
         </Node>
       </div>
 
-      <Node ref={centerRef} label="VidGo" className="size-18 border-primary/40 bg-primary/10 shadow-primary/20">
+      <Node ref={centerRef} label="Vendy Stack" className="size-18 border-primary/40 bg-primary/10 shadow-primary/20">
         <BrandMark className="size-10" />
       </Node>
 

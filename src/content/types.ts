@@ -73,43 +73,64 @@ export interface HomeContent {
   keywords: KeywordCluster[];
   badge: string;
   headline: string;
-  typewriter: string[];
-  intro: string;
-  introAi: string;
+  subline: string;
   bookDemo: string;
   seePlatform: TextLink;
   heroAlt: string;
-  stats: Stat[];
-  stackTitle: string;
-  stack: string[];
-  positioning: {
+  metrics: { value: string; label: string }[];
+  services: { title: string; subtitle: string; items: string[] };
+  pillars: {
     eyebrow: string;
     title: string;
-    above: { eyebrow: string; title: string; body: string; chips: string[] };
-    entry: { eyebrow: string; title: string; body: string; tag: string };
+    chart: { value: string; label: string; caption: string };
+    items: { title: string; body: string }[];
+    verify: string;
   };
-  why: {
+  marketing: {
+    eyebrow: string;
+    title: string;
+    items: { title: string; body: string; chips?: string[] }[];
+    live: {
+      title: string;
+      badge: string;
+      searchedLabel: string;
+      viewedLabel: string;
+      searched: { name: string; count: number }[];
+      viewed: { name: string; count: number }[];
+    };
+  };
+  flow: {
     eyebrow: string;
     title: string;
     description: string;
-    speed: { title: string; p1: string; p2: string; link: string };
-    doors: { title: string; items: { when: string; body: string }[]; body: string; link: TextLink };
+    center: string;
+    forwardLabel: string;
+    returnLabel: string;
+    forward: string[];
+    back: string[];
+    note: string;
   };
-  bento: {
+  simple: {
     eyebrow: string;
     title: string;
     description: string;
-    cards: { name: string; description: string; href: string; cta: string; points: string[] }[];
+    tangle: string;
+    clean: string;
+    nodes: string[];
   };
-  measured: {
+  pricing: { title: string; body: string };
+  stack: { techTitle: string; tech: string[]; integrationsTitle: string; integrations: string[] };
+  migration: { eyebrow: string; title: string; items: { title: string; body: string }[]; figureAlt: string };
+  founder: {
     eyebrow: string;
-    title: string;
-    body: string;
-    items: string[];
-    pagespeed: string;
-    demo: string;
-    scores: { score: number; label: string }[];
-    caption: string;
+    name: string;
+    role: string;
+    lead: string;
+    body: string[];
+    facts: string[];
+    photoAlt: string;
+    article: TextLink;
+    more: TextLink;
   };
   portfolio: {
     eyebrow: string;
@@ -117,24 +138,20 @@ export interface HomeContent {
     description: string;
     items: { kind: string; name: string; body: string; facts: string[] }[];
     comingSoon: { kind: string; title: string; logoAlt: string };
+    inProgress: { kind: string; title: string; name: string };
+    preview: string;
+    current: string;
     open: string;
     quote: string;
     quoteName: string;
     quoteAlt: string;
   };
-  steps: {
-    eyebrow: string;
-    title: string;
-    description: string;
-    items: { n: string; title: string; body: string }[];
-  };
   partners: {
     eyebrow: string;
     title: string;
-    cards: { title: string; tag?: string; body: string }[];
+    cards: { title: string; tag?: string; body: string; href?: string }[];
     note: LinkedSentence;
   };
-  isolation: string;
   blog: { eyebrow: string; title: string; description: string; all: string; read: string };
 }
 
@@ -227,6 +244,7 @@ export interface AboutContent {
       imageAlt: string;
       cta: string;
     };
+    interview: { outlet: string; kind: string; title: string; body: string; date: string; dateLabel: string; href: string; cta: string };
     video: {
       outlet: string;
       kind: string;

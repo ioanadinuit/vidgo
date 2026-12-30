@@ -10,9 +10,9 @@ export const security: SecurityContent = {
   breadcrumb: "Security",
   header: {
     eyebrow: "Security",
-    title: "Every plugin is a door. VidGo has no plugins.",
+    title: "Every plugin is a door. Vendy Stack has no plugins.",
     description:
-      "In a store on an open-source platform, features come as extensions written by other people, updated at a different pace, with bugs you learn about from the press. At VidGo, authentication, payments, invoices and delivery are platform code, tested and updated together.",
+      "In a store on an open-source platform, features come as extensions written by other people, updated at a different pace, with bugs you learn about from the press. At Vendy Stack, authentication, payments, invoices and delivery are platform code, tested and updated together.",
   },
   incidents: {
     eyebrow: "Four cases from 2026",

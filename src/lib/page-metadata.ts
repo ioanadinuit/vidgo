@@ -85,7 +85,7 @@ export function blogPostMetadata(locale: Locale, slug: string): Metadata {
     openGraph: {
       type: "article",
       locale: ogLocale[locale],
-      siteName: "VidGo Technologies",
+      siteName: "Vendy Stack",
       url,
       title: post.ogTitle,
       description: post.ogDescription,

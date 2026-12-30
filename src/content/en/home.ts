@@ -2,145 +2,158 @@ import type { HomeContent } from "@/content/types";
 
 export const home: HomeContent = {
   keywords: ["platform", "erp", "seo", "migration"],
-  badge: "E-commerce platform built and maintained in Romania",
-  headline: "Your online store,",
-  typewriter: ["fast and modern.", "without plugins.", "on your own server.", "with automatic invoicing."],
-  intro:
-    "Speed turns the traffic you already pay for into orders. Automation takes you out of the day-to-day work. Tax compliance and GDPR come included, not as a separate project, paid for a second time.",
-  introAi:
-    "AI fills in the empty SEO elements across your catalog, so you write less and rank better. Orders, invoices and customer data stay deterministic and on your server, GDPR- and ANAF-safe.",
+  badge: "Ready for performance from launch day",
+  headline: "The technology of **Fortune 500** companies, for your online store.",
+  subline: "Maintained in the interest of large corporations, so it delivers superior performance and security.",
   bookDemo: "Request a free demo",
   seePlatform: { text: "See everything it includes", href: "/en/platform" },
-  heroAlt: "The VidGo admin panel on a laptop: the order list, with the VidGo Technologies logo",
-  stats: [
-    { value: 100, suffix: "/100", label: "SEO score, on every store" },
-    { value: 100000, suffix: "+", label: "products in the speed demo" },
-    { value: 7010, suffix: "", label: "products migrated to biotu.ro" },
-    { value: 0, suffix: "", label: "plugins to maintain" },
+  heroAlt: "The Vendy Stack admin panel on a laptop: the order list, with the Vendy Stack logo",
+  metrics: [
+    { value: "0", label: "security incidents" },
+    { value: "99.99%", label: "availability" },
+    { value: "< 1.5 s", label: "load time on mobile" },
+    { value: "0", label: "plugins to maintain" },
   ],
-  stackTitle: "Integrations built into the platform, not bought as plugins",
-  stack: [
-    "Stripe",
-    "Netopia",
-    "e-Factura (XML UBL)",
-    "Google Merchant",
-    "Sign in with Google",
-    "Innoship",
-    "Disivo",
-    "Dyver.AI",
-    "Cloudflare",
-    "Hetzner",
-    "Scaleway",
-    "PostgreSQL",
-    "Redis",
-  ],
-  positioning: {
-    eyebrow: "Where we stand",
-    title: "Above the **crowded** entry level.",
-    above: {
-      eyebrow: "The layer above",
-      title: "Shops that have outgrown their tech",
-      body: "They need more than a hosted all-in-one platform can give.",
-      chips: ["Own server and data", "Speed at scale", "Built-in automation"],
-    },
-    entry: {
-      eyebrow: "Entry level",
-      title: "Stores just starting out",
-      body: "Solutions for launching a first online store. VidGo serves stores that have grown beyond this stage.",
-      tag: "",
-    },
+  services: {
+    title: "Main services",
+    subtitle: "A complete package, so you can focus on your business.",
+    items: ["E‑commerce platform", "Website design", "Marketing", "Full integrations with ERPs, CRMs or other tools"],
   },
-  why: {
-    eyebrow: "Why not a plugin-based store",
-    title: "On open-source platforms, speed and security are **separate projects**.",
-    description:
-      "Both are bought on top, maintained by someone and break at the next update. At VidGo they are the platform.",
-    speed: {
-      title: "Speed takes a whole industry",
-      p1: "A 12-minute guide from Search Engine Journal explains why WooCommerce slows down once customers actually use the store, and what has to be fitted so that it does not: NGINX instead of Apache, PHP-FPM, Redis with Object Cache Pro, a system cron, layered caching. All extra, all to be maintained.",
-      p2: "VidGo has nothing on that list to fix. A Java backend, Redis and server-rendered pages are the platform, not a tuning project. On a catalog of 100,000 products, the server responds in under 0.2 seconds on desktop.",
-      link: "The Search Engine Journal article",
-    },
-    doors: {
-      title: "Every plugin is a door",
-      items: [
-        {
-          when: "January 2026 · WooCommerce Square.",
-          body: "A vulnerability allowed unauthenticated access to saved payment methods and fraudulent payments. A flaw in one plugin directly affected payment security.",
-        },
-        {
-          when: "July 2026 · PrestaShop.",
-          body: "The ps_facetedsearch module allowed a complete server takeover with a single unauthenticated request. Severity: 10 out of 10.",
-        },
-      ],
-      body: "VidGo builds essential capabilities into the platform, without separate store plugins to maintain. Card payments are processed by Stripe or Netopia; card details do not pass through the store's server.",
-      link: { text: "How security is designed", href: "/en/security" },
-    },
-  },
-  bento: {
-    eyebrow: "What it includes",
-    title: "Everything a store needs, **already built**.",
-    description:
-      "A single application: storefront, admin panel and backend. No app-store rent, no fragile integrations to maintain.",
-    cards: [
-      {
-        name: "Speed and SEO from day one",
-        description:
-          "Server-rendered pages, clean URLs, canonicals, sitemaps, structured data, robots.txt and llms.txt. 301 redirects from the old addresses at migration.",
-        href: "/en/platform#seo",
-        cta: "SEO, AEO, GEO details",
-        points: ["SSR", "SEO score 100", "Automatic sitemap", "JSON-LD", "llms.txt", "301 at migration", "WebP"],
-      },
-      {
-        name: "Invoices and tax documents",
-        description:
-          "Automatic invoice at the right moment for each payment method, pro-forma invoice for bank transfer, credit note on refund, e-Factura XML (Romanian e-invoicing), export for accounting.",
-        href: "/en/platform#invoicing",
-        cta: "How they are issued",
-        points: ["e-Factura XML", "Pro-forma invoice", "Credit note", "Accounting export"],
-      },
-      {
-        name: "Stock, variants, suppliers",
-        description:
-          "Stock management with threshold and reservation at order, products with variants, CSV import with smart matching, synchronisation from supplier feeds.",
-        href: "/en/platform#catalog",
-        cta: "Catalog and stock",
-        points: ["Stock threshold", "Variants", "CSV import", "Supplier feeds"],
-      },
-      {
-        name: "Orders, payments, delivery",
-        description:
-          "Stripe, Netopia, bank transfer and cash on delivery in a single flow. Shipping label (AWB) generated automatically through Innoship when the order is placed. Refund engine with every effect automatic.",
-        href: "/en/platform#orders",
-        cta: "The order flow",
-        points: ["Stripe", "Netopia", "Bank transfer", "Cash on delivery", "Innoship AWB", "Refunds", "Digital returns"],
-      },
-    ],
-  },
-  measured: {
-    eyebrow: "Measured, not promised",
-    title: "A real store, tested with the **Google** tool.",
-    body: "biotu.ro, a live store with over 7,000 products, measured on mobile, the stricter test variant. Open the link and run the test yourself.",
+  pillars: {
+    eyebrow: "Performance",
+    title: "Your business grows. The application serves **without interruptions**.",
+    chart: { value: "99.99%", label: "availability", caption: "A good sign of performance: the store stays available as you grow." },
     items: [
-      "Performance 95, accessibility 95, best practices 100, SEO 100 (PageSpeed Insights, mobile, August 2026)",
-      "Independent SEO audit: A on every factor the platform is responsible for",
-      "Demo with 100,000 products: performance 96 on desktop, SEO 100, server response under 0.2 s (Lighthouse, 11.09.2026)",
-      "New domain, no redirects, no ads: average Google position 29.9 one month after indexing, with about 2,000 products still uncrawled (Search Console, September 2026)",
+      {
+        title: "Bots and traffic handled, served in under 1.5 s",
+        body: "Customers are served in optimal time.",
+      },
+      {
+        title: "The technology of Fortune 500 companies works for you",
+        body: "Just as it works for large corporations, which have every interest in keeping it up to date with the latest technical requirements.",
+      },
+      {
+        title: "The security of financial companies",
+        body: "Built in naturally, from the start. Without the security incidents of PHP solutions and plugins.",
+      },
+      {
+        title: "Dedicated servers, adaptable to your needs",
+        body: "Scalable when you need more power for your campaigns.",
+      },
     ],
-    pagespeed: "Check biotu.ro on PageSpeed",
-    demo: "Open the demo with 100,000 products",
-    scores: [
-      { score: 95, label: "Performance" },
-      { score: 95, label: "Accessibility" },
-      { score: 100, label: "Best practices" },
-      { score: 100, label: "SEO" },
+    verify: "Check it yourself on PageSpeed",
+  },
+  marketing: {
+    eyebrow: "Marketing",
+    title: "Marketing integrations that **actually work**.",
+    items: [
+      {
+        title: "Google Pixel, Meta Pixel and Google Merchant Center",
+        body: "Integrated automatically.",
+      },
+      {
+        title: "Native tracking of the most searched and most viewed products",
+        body: "Live, right in the admin panel.",
+      },
+      {
+        title: "Modern, with AI where it matters",
+        body: "",
+        chips: ["Automatic SEO completion", "SEO element evaluation", "Web editing without technical skills", "Chatbot integration", "GEO and AEO integrations"],
+      },
+      {
+        title: "Automatic emails, straight from the platform",
+        body: "Abandoned cart recovery, feedback requests and win-back emails.",
+      },
     ],
-    caption: "Google PageSpeed Insights, mobile · biotu.ro · August 2026",
+    live: {
+      title: "Tracked products",
+      badge: "Live",
+      searchedLabel: "Most searched",
+      viewedLabel: "Most viewed",
+      searched: [
+        { name: "Running shoes", count: 184 },
+        { name: "Urban backpack 25 L", count: 142 },
+        { name: "Wireless headphones", count: 97 },
+        { name: "Smartwatch", count: 61 },
+      ],
+      viewed: [
+        { name: "Wireless headphones", count: 412 },
+        { name: "Running shoes", count: 356 },
+        { name: "LED desk lamp", count: 228 },
+        { name: "Urban backpack 25 L", count: 173 },
+      ],
+    },
+  },
+  flow: {
+    eyebrow: "Deterministic automation",
+    title: "From order to shipping, **one single flow**.",
+    description: "Each step triggers the next one automatically, either directly in the platform or through the ERP integrations, with no manual intervention. The application knows how to do everything on its own, with data privacy respected.",
+    center: "No manual work",
+    forwardLabel: "The order",
+    returnLabel: "Returns, included",
+    forward: ["Order placed", "Stock reserved", "Payment confirmed", "Invoice issued", "Shipping label issued", "Pickup via Innoship"],
+    back: ["Electronic return", "Stock reallocated", "Return invoice", "Automatic refund*"],
+    note: "* Automatic refunds work for payments made through Stripe.",
+  },
+  simple: {
+    eyebrow: "No complexity",
+    title: "Full integration with payments, couriers,\ninvoices, marketplaces, suppliers and **ERP**.",
+    description: "No plugins. Everything comes included, from day one.",
+    tangle: "Complicated upgrades and integrations",
+    clean: "No plugins, everything included",
+    nodes: ["Payments", "Couriers", "Invoices", "Marketplaces", "Suppliers", "ERP"],
+  },
+  pricing: {
+    title: "Predictable pricing, no transaction fees.",
+    body: "You know the cost upfront.",
+  },
+  stack: {
+    techTitle: "The technology inside the platform",
+    tech: ["Java 21", "Spring Boot", "PostgreSQL", "Redis", "jOOQ", "Liquibase", "HashiCorp Vault", "Nuxt", "Vue", "Docker", "Cloudflare"],
+    integrationsTitle: "Integrations built into the platform, not bought as plugins",
+    integrations: ["Google Merchant", "eMAG", "Stripe", "Netopia", "e-Factura (XML UBL)", "Innoship", "Sign in with Google", "Meta Pixel", "Disivo", "Hetzner", "Scaleway"],
+  },
+  migration: {
+    eyebrow: "Migration",
+    title: "Easy migration, **no headaches**.",
+    items: [
+      {
+        title: "We take care of everything",
+        body: "Product migration, existing features already tested, supplier integrations, testing before launch. We put your old site back for FREE, within a month, if you do not like it.",
+      },
+      {
+        title: "Visible to you from day one",
+        body: "You follow the store live while it is being built.",
+      },
+      {
+        title: "0 SEO losses",
+        body: "With us, SEO and your presence in Google are optimised during migration, for growth. The old links are kept.",
+      },
+    ],
+    figureAlt: "A person relaxes on a lounge chair, drink in hand, while the migration happens",
+  },
+  founder: {
+    eyebrow: "Who builds Vendy Stack",
+    name: "Ioana Dinu",
+    role: "Founder, Vendy Stack",
+    lead: "You get technical consultancy from a complete team, led by an IT expert.",
+    body: [
+      "I have been programming since I was 14 and have 15 years of experience in software development. I studied Computer Science at Babeș-Bolyai University, with a bachelor's thesis on AI technologies, and hold a master's in distributed systems.",
+      "At Jumbo, in the Netherlands, I worked in online retail and specialised in large-scale e-commerce.",
+      "I started Vendy Stack in 2023 as the platform larger merchants could not find: no plugins, maintained by the person who wrote it.",
+    ],
+    facts: ["15 years of experience", "Bachelor's thesis on AI", "Online retail at Jumbo, Netherlands", "Babeș-Bolyai, Cluj"],
+    photoAlt: "Ioana Dinu, founder of Vendy Stack",
+    article: {
+      text: "Read the interview on start-up.ro (Romanian)",
+      href: "https://start-up.ro/de-la-stocurile-jumbo-la-propriul-startup-cum-a-construit-ioana-dinu-platforma-de-e-commerce-vidgo/",
+    },
+    more: { text: "More about me", href: "/en/about" },
   },
   portfolio: {
     eyebrow: "Portfolio",
-    title: "Stores running on **VidGo**.",
-    description: "Open them and use them like an ordinary shopper: search, filter, add to cart.",
+    title: "Stores running on **Vendy Stack**.",
+    description: "Open them and use them like an ordinary shopper.",
     items: [
       {
         kind: "Live store",
@@ -156,43 +169,18 @@ export const home: HomeContent = {
       },
     ],
     comingSoon: {
-      kind: "Coming soon",
+      kind: "Store in progress",
       title: "We are migrating and launching the new optimac.ro soon.",
       logoAlt: "optiMac",
     },
+    inProgress: { kind: "Live store", title: "The new PI Medical online store is live.", name: "PI Medical" },
+    preview: "See the store in progress",
+    current: "The current store",
     open: "Open",
     quote:
       "“It is so fast that I do not have time to blink. I make hundreds of product updates in under a second. The migration was simple: the old customers were moved without noticing anything. I have a technology that lets me grow to the size of my catalog. It is like having your own platform, with real technical support behind it.”",
     quoteName: "Elena Săulescu",
     quoteAlt: "Elena Săulescu, biotu.ro",
-  },
-  steps: {
-    eyebrow: "How you go live",
-    title: "Your cloud. The store up in **5 minutes**.",
-    description:
-      "The application installs itself automatically on a VPS in the account of the provider you choose and starts in five minutes. Your infrastructure, your data. The migration itself has four steps.",
-    items: [
-      {
-        n: "1",
-        title: "Assess",
-        body: "We look together at the current store, the catalog and the workflows. We decide what moves and what gets improved.",
-      },
-      {
-        n: "2",
-        title: "Build",
-        body: "The new store gets your brand, with products, orders and customers imported. The old one keeps selling.",
-      },
-      {
-        n: "3",
-        title: "Test",
-        body: "You check everything on a private link: checkout, payments, invoices, emails. Nothing goes live until it works.",
-      },
-      {
-        n: "4",
-        title: "Migrate",
-        body: "We move the domain with the redirects prepared. Google rankings and customer accounts are kept.",
-      },
-    ],
   },
   partners: {
     eyebrow: "Integrations and partners",
@@ -205,27 +193,27 @@ export const home: HomeContent = {
       {
         title: "Disivo",
         tag: "Extra service: prices optimised against the competition",
-        body: "Dynamic pricing for large catalogs: competitor monitoring, margin rules and AI-driven price strategy. Reseller offer for VidGo customers.",
+        body: "Dynamic pricing for large catalogs: competitor monitoring, margin rules and AI-driven price strategy. Reseller offer for Vendy Stack customers.",
       },
       {
-        title: "Dyver.AI",
-        body: "Turns supplier and catalog data from any source into correct, SEO-optimised listings, for any channel.",
+        title: "TiD iT®",
+        href: "https://tid.it.com/",
+        tag: "Extra service: cybersecurity",
+        body: "TiD iT® is an IT security company that protects small businesses and families on 5 layers: network, devices, users, advanced parental control and backup.",
       },
       {
         title: "Cyber Micro Services",
         tag: "Extra service: mobile app publishing",
-        body: "Mobile app publishing: the VidGo store also reaches customers as an app on their phone.",
+        body: "Mobile app publishing: the Vendy Stack store also reaches customers as an app on their phone.",
       },
     ],
     note: {
-      text: "Agency or developer? You bring the client, VidGo delivers the platform, and you earn a recurring percentage of the subscription of every store you bring.",
+      text: "Agency or developer? You bring the client, Vendy Stack delivers the platform, and you earn a recurring percentage of the subscription of every store you bring.",
       link: "Let's talk",
       href: "/en/contact",
       after: ".",
     },
   },
-  isolation:
-    "Each store runs isolated, on its own server, with tokens encrypted at rest, with automatic certificates and backups. An incident at one store does not reach another.",
   blog: {
     eyebrow: "From the blog",
     title: "What we learned building fast stores.",

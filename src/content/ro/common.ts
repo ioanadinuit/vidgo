@@ -19,7 +19,7 @@ export const common: CommonContent = {
     { text: "Contact", href: "/contact" },
   ],
   header: {
-    homeLabel: "VidGo Technology — acasă",
+    homeLabel: "Vendy Stack — acasă",
     menuLabel: "Meniu principal",
     bookDemo: "Solicită un demo gratuit",
   },
@@ -63,8 +63,8 @@ export const common: CommonContent = {
         ],
       },
     ],
-    copyright: "© 2026 VidGo Technology · Platformă e-commerce completă, întreținută cap-coadă.",
-    company: "VidGo Technologies este un produs E SHOP TECH SRL · CUI 50709956 · Nr. Reg. Com. J2024031300009 · Str. Răsăritului 73, 400587 Cluj-Napoca, jud. Cluj",
+    copyright: "© 2026 Vendy Stack · Platformă e-commerce completă, întreținută cap-coadă.",
+    company: "Vendy Stack este un produs E SHOP TECH SRL · CUI 50709956 · Nr. Reg. Com. J2024031300009 · Str. Răsăritului 73, 400587 Cluj-Napoca, jud. Cluj",
     founder: "Ioana Dinu · Fondator",
   },
   cta: {

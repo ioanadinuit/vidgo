@@ -9,7 +9,7 @@ const BASE = siteConfig.url;
 
 const publisher = {
   "@type": "Organization",
-  name: "VidGo Technologies",
+  name: "Vendy Stack",
   url: `${BASE}/`,
 };
 
@@ -58,21 +58,21 @@ function breadcrumb(slug: string, name: string): string {
 }
 
 export const blogListing: BlogListing = {
-  title: "E-commerce, performance and AI blog | VidGo Technologies",
+  title: "E-commerce, performance and AI blog | Vendy Stack",
   description:
-    "Clear explanations of online store speed, theme structure, indexing, AI crawlers, Google Merchant Center and the automations included in the VidGo platform.",
+    "Clear explanations of online store speed, theme structure, indexing, AI crawlers, Google Merchant Center and the automations included in the Vendy Stack platform.",
   robots: "index,follow,max-image-preview:large",
-  ogTitle: "E-commerce, performance and AI blog | VidGo Technologies",
+  ogTitle: "E-commerce, performance and AI blog | Vendy Stack",
   ogDescription:
     "Practical guides on how an online store becomes faster, easier to find and easier to understand — by people and by robots.",
-  eyebrow: "VidGo Knowledge",
+  eyebrow: "Vendy Stack Knowledge",
   heading: "E-commerce explained without jargon.",
   intro:
     "The tools that make a store visible, fast and easy to manage — explained through their concrete effect on the business.",
   jsonLd: JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "VidGo Technologies Blog",
+    name: "Vendy Stack Blog",
     url: `${BASE}/en/blog`,
     inLanguage: "en",
     publisher,
@@ -114,7 +114,7 @@ export const blogListing: BlogListing = {
 export const blogPosts: BlogPost[] = [
   {
     slug: "dropshipping-romanian-suppliers",
-    title: "Dropshipping with Romanian suppliers: synced stock | VidGo",
+    title: "Dropshipping with Romanian suppliers: synced stock | Vendy Stack",
     description:
       "How to keep stock, prices and photos in sync across several XML suppliers: per-supplier settings, a markup formula and out-of-stock picked up automatically.",
     author: "Ioana Dinu",
@@ -147,7 +147,7 @@ export const blogPosts: BlogPost[] = [
       { id: "continut", label: "Descriptions and photos" },
       { id: "biotu", label: "The biotu.ro case" },
       { id: "verifica", label: "What to check" },
-      { id: "vidgo", label: "The VidGo approach" },
+      { id: "vendystack", label: "The Vendy Stack approach" },
     ],
     jsonLd: [
       posting({
@@ -175,7 +175,7 @@ export const blogPosts: BlogPost[] = [
 <p>Import plugins usually solve part of this and break at the first platform update, exactly when the catalog gets large.</p>
 
 <h2 id="furnizori">2. Every supplier, set up once</h2>
-<p>The answer is for each supplier to have its own configuration, done once and then left to work on its own. In VidGo, a supplier is set up directly from the admin:</p>
+<p>The answer is for each supplier to have its own configuration, done once and then left to work on its own. In Vendy Stack, a supplier is set up directly from the admin:</p>
 <ul>
 <li>the address of the XML export it sends;</li>
 <li>how often it is updated, separately for each supplier;</li>
@@ -205,7 +205,7 @@ export const blogPosts: BlogPost[] = [
 <p>The same goes for photos: if the supplier changes its pictures, you can take them automatically. If you have your own photos, they stay untouched.</p>
 
 <h2 id="biotu">6. How it works at biotu.ro</h2>
-<p><a href="https://biotu.ro" rel="noopener">biotu.ro</a> runs on VidGo with a catalog of more than 7,000 organic and natural products, sourced from about 12 suppliers. Each one sends an XML export and each one has its own update, price and content settings.</p>
+<p><a href="https://biotu.ro" rel="noopener">biotu.ro</a> runs on Vendy Stack with a catalog of more than 7,000 organic and natural products, sourced from about 12 suppliers. Each one sends an XML export and each one has its own update, price and content settings.</p>
 <p>At large volumes, import speed matters too. In our tests, 5,000 products were imported and linked to categories and producers in under 3 seconds, and the import flagged the links that did not match because of typos. Admin operations stay just as fast with 100,000 products in the catalog.</p>
 <div class="callout">“It is so fast I barely have time to blink. I make hundreds of product updates in under a second.” <strong>Elena Săulescu, biotu.ro</strong></div>
 <p>The full results, from uptime to Google position, are in the <a href="/en/case-study">biotu.ro case study</a>.</p>
@@ -221,7 +221,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 <p>If the answer to two or more of these is “no” or “with a plugin”, the problem is not your suppliers. It is the platform.</p>
 
-<h2 id="vidgo">What is already included in VidGo</h2>
+<h2 id="vendystack">What is already included in Vendy Stack</h2>
 <ul>
 <li>suppliers configured from the admin, with import from XML exports;</li>
 <li>update frequency set separately for each supplier;</li>
@@ -236,7 +236,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-store-speed",
-    title: "Online store speed: what Google measures | VidGo",
+    title: "Online store speed: what Google measures | Vendy Stack",
     description:
       "What LCP, INP and CLS mean for an online store, why “it works fine on my phone” is misleading, where the seconds go and what it costs in orders.",
     author: "Ioana Dinu",
@@ -266,7 +266,7 @@ export const blogPosts: BlogPost[] = [
       { id: "unde-se-duc", label: "Where the seconds go" },
       { id: "cat-costa", label: "What it costs in money" },
       { id: "ce-se-poate", label: "What can be fixed and what cannot" },
-      { id: "vidgo", label: "The VidGo approach" },
+      { id: "vendystack", label: "The Vendy Stack approach" },
     ],
     jsonLd: [
       posting({
@@ -326,9 +326,9 @@ export const blogPosts: BlogPost[] = [
 <p>What optimisation does not fix is the architecture. If the platform builds every page from scratch on every visit, if the theme delivers code for cases that do not concern you, if ten modules load because a single one needs them — the ceiling is set by construction. You can climb from 25 to 45. From 25 to 90, no.</p>
 <div class="callout"><strong>The test that settles it:</strong> compare the mobile score with the desktop score. If desktop is good and mobile is poor, the problem is weight and it can be optimised. If both are poor, the brake does not come from the visitor's device but from the structure of the page — and there optimisation has limits.</div>
 
-<h2 id="vidgo">How VidGo approaches the problem</h2>
+<h2 id="vendystack">How Vendy Stack approaches the problem</h2>
 <p>The platform I am building starts from the opposite premise: performance is not added at the end, it is decided at the beginning. Catalog pages are rendered on the server, so the visitor and the crawler receive ready-built HTML, not an empty page that fills in afterwards. There is no plugin layer: the features a store needs — digital returns, e-Factura (Romanian e-invoicing), stock synchronisation, search — are part of the platform and do not each bring their own baggage of code.</p>
-<p>Images, the third cause in the list above, come in two versions in VidGo. For every photo, the platform also keeps a small, compressed version, used on mobile and in product cards in categories and search, where the customer is only browsing. The full-size photo loads on the product page, where it is actually looked at closely. The phone no longer downloads megabytes for a thumbnail. The details are on the <a href="/en/platform#images">platform page</a>.</p>
+<p>Images, the third cause in the list above, come in two versions in Vendy Stack. For every photo, the platform also keeps a small, compressed version, used on mobile and in product cards in categories and search, where the customer is only browsing. The full-size photo loads on the product page, where it is actually looked at closely. The phone no longer downloads megabytes for a thumbnail. The details are on the <a href="/en/platform#images">platform page</a>.</p>
 <p>Under the hood run technologies used by Fortune 500 companies: Java 21, PostgreSQL 17 and caching on product loading. Not because it sounds impressive, but because a store with twenty thousand products and seasonal traffic needs the same foundations as a large application, only at a different scale.</p>
 
 <section class="sources"><h2>Sources and further reading</h2><ul><li><a href="https://web.dev/articles/vitals" rel="noopener">web.dev: Core Web Vitals — LCP, INP, CLS</a></li><li><a href="https://pagespeed.web.dev/" rel="noopener">Google PageSpeed Insights — the public test</a></li><li><a href="https://developers.google.com/search/docs/appearance/page-experience" rel="noopener">Google Search Central: page experience in ranking</a></li><li><a href="https://web.dev/case-studies" rel="noopener">web.dev: case studies on speed and conversion</a></li></ul></section>
@@ -336,7 +336,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-indexing-changed",
-    title: "Robots.txt and page indexing: what changed | VidGo",
+    title: "Robots.txt and page indexing: what changed | Vendy Stack",
     description:
       "What robots.txt does and does not do, why pages are not indexed and how to check in two minutes what robots see: crawl budget, server rendering, AI crawlers.",
     author: "Ioana Dinu",
@@ -369,7 +369,7 @@ export const blogPosts: BlogPost[] = [
       { id: "robots-txt", label: "Robots.txt and indexing" },
       { id: "verificare", label: "Check for yourself" },
       { id: "ce-inseamna", label: "What it means for you" },
-      { id: "vidgo", label: "The VidGo approach" },
+      { id: "vendystack", label: "The Vendy Stack approach" },
     ],
     jsonLd: [
       posting({
@@ -462,7 +462,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 <p>The practical conclusion is not that classic SEO is dead. It is that it has become the second step. The first step is for the site to be readable: complete HTML from the server, clear structure, data declared explicitly, no pages that waste the robot's budget.</p>
 <p>The unfair part is that none of the above depends on the merchant. It depends on the platform. A store built on a theme that renders everything in the browser and on a layer of modules that generate thousands of useless addresses starts with a handicap, however good the products and however much is invested in promotion.</p>
 
-<h2 id="vidgo">What VidGo does about it</h2>
+<h2 id="vendystack">What Vendy Stack does about it</h2>
 <ul>
 <li>catalog pages rendered on the server, so complete HTML for any reader;</li>
 <li><code>robots.txt</code>, XML sitemap and <code>llms.txt</code> generated and maintained automatically, not written once by hand;</li>
@@ -508,7 +508,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
       { id: "roboti", label: "What the robot sees" },
       { id: "alta-abordare", label: "Design as a setting" },
       { id: "ce-faci", label: "What to do now" },
-      { id: "vidgo", label: "How VidGo is built" },
+      { id: "vendystack", label: "How Vendy Stack is built" },
     ],
     jsonLd: [
       posting({
@@ -567,7 +567,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 </ol>
 <p>The third point is the one that settles the discussion. A heavy theme can be adjusted, it cannot be redesigned. At some point, the money spent on successive optimisations exceeds the cost of a build done properly from the start.</p>
 
-<h2 id="vidgo">How VidGo is built</h2>
+<h2 id="vendystack">How Vendy Stack is built</h2>
 <p>A single base for all stores, rendered on the server, with the commerce features included in the platform — no layer of modules each bringing its own code. On top of the base, skins are applied: design presets, not separate projects. A store can look editorial, minimalist or classic without anything in the engine being different.</p>
 <p>Under the hood run Java 21, PostgreSQL 17 and caching on product loading — the same foundations used by Fortune 500 companies. Performance and security updates come automatically, for everyone, and do not depend on the compatibility of a third-party module.</p>
 
@@ -576,7 +576,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
   },
   {
     slug: "google-ai-visibility",
-    title: "SEO for an online store: Google and AI visibility | VidGo",
+    title: "SEO for an online store: Google and AI visibility | Vendy Stack",
     description:
       "SEO for an online store, explained simply: robots.txt, sitemap, llms.txt, Google Merchant Center, structured data and AI-assisted search.",
     author: "Ioana Dinu",
@@ -606,7 +606,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
       { id: "relevanta", label: "AI-assisted SEO evaluations" },
       { id: "cautare", label: "AI search" },
       { id: "sistem", label: "The complete system" },
-      { id: "vidgo", label: "What VidGo includes" },
+      { id: "vendystack", label: "What Vendy Stack includes" },
     ],
     jsonLd: [
       posting({
@@ -630,7 +630,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 <h3>The sitemap is the public inventory of the important content</h3>
 <p>A good XML sitemap lists the canonical pages worth discovering: products, categories and articles. For a store with thousands of products, it shortens the path between a change and its discovery by the search engine. It must be generated automatically, updated when the catalog changes and declared in <code>robots.txt</code> and Search Console.</p>
 <h3>llms.txt: a useful summary, not a magic shortcut</h3>
-<p><code>llms.txt</code> gives AI systems a structured summary of the site and links to the important resources. It is an emerging convention, not a universal standard and not a confirmed ranking factor. Its value is clarity: it describes concisely what the store offers and where the canonical information is. In VidGo it is generated as part of the AI access layer, together with explicit rules for crawlers.</p>
+<p><code>llms.txt</code> gives AI systems a structured summary of the site and links to the important resources. It is an emerging convention, not a universal standard and not a confirmed ranking factor. Its value is clarity: it describes concisely what the store offers and where the canonical information is. In Vendy Stack it is generated as part of the AI access layer, together with explicit rules for crawlers.</p>
 <h3>Server rendering: what the crawler receives on the first request</h3>
 <p>Access is not only permission. A crawler can be allowed in and still find nothing to read. A store that builds its pages in the visitor's browser sends it an almost empty page, and AI crawlers do not execute JavaScript. A server-rendered store sends complete HTML, with products, prices and links, ready to read. That is why server rendering sits underneath everything else: the sitemap, structured data and good copy do not help if the page arrives empty at whoever reads it. The details are in <a href="/en/blog/how-indexing-changed#cititori-noi">the article on page indexing</a>.</p>
 
@@ -646,7 +646,7 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 
 <h2 id="relevanta">3. Relevance: AI-assisted SEO evaluations</h2>
 <p>A classic audit finds technical errors: missing title, incorrect canonical, image without alternative text, slow page. AI can add a second layer: it evaluates whether the description answers the shopper's intent, whether the information is specific enough and whether similar pages cannibalise each other.</p>
-<p>In the VidGo platform, the AI evaluation can flag:</p>
+<p>In the Vendy Stack platform, the AI evaluation can flag:</p>
 <ul><li>titles and descriptions that are too generic or duplicated;</li><li>missing benefits, specifications or frequently asked questions;</li><li>terms that shoppers use but which do not appear naturally in the content;</li><li>weak metadata and texts that do not differentiate the product;</li><li>mismatches between the feed, the structured data and the visible page.</li></ul>
 <p>Important: the AI must not automatically publish unverified texts. It is an evaluator and an accelerator. The product data remains the source of truth, and the final content must be correct, useful and faithful to the offer.</p>
 
@@ -661,9 +661,9 @@ Sitemap: https://yourstore.com/sitemap.xml</code></pre>
 <ol><li><strong>The crawler gets in</strong> through correct rules and discovers the URL in the sitemap.</li><li><strong>The engine understands</strong> the product through structured data and the feed.</li><li><strong>The content is improved</strong> through the AI evaluation, without inventing attributes.</li><li><strong>The shopper finds</strong> the product through Google, commercial surfaces or internal search.</li><li><strong>The system stays synchronised</strong> when the catalog changes.</li></ol>
 <div class="callout"><strong>Being “ahead of time” does not mean promising that AI will automatically recommend the store.</strong> It means the infrastructure is prepared for the way modern engines consume information: accessible, structured, consistent and easy to verify.</div>
 
-<h2 id="vidgo">What is already included in VidGo</h2>
+<h2 id="vendystack">What is already included in Vendy Stack</h2>
 <ul><li>pages rendered on the server, so complete HTML for any reader;</li><li><code>robots.txt</code>, XML sitemap and <code>llms.txt</code> generated and maintained;</li><li>structured data for products and the store's architecture;</li><li>Google Merchant Center integration and synchronisation;</li><li>AI-assisted SEO evaluations for content and metadata;</li><li>smart search and autocomplete for the catalog;</li><li>technical monitoring, speed and continuous maintenance.</li></ul>
-<p>These are things a store owner should not be obliged to buy separately, connect through plugins and check manually after every update. In VidGo, they are part of the platform.</p>
+<p>These are things a store owner should not be obliged to buy separately, connect through plugins and check manually after every update. In Vendy Stack, they are part of the platform.</p>
 
 <section class="sources"><h2>Sources and further reading</h2><ul><li><a href="https://developers.google.com/search/docs/specialty/ecommerce" rel="noopener">Google Search Central: SEO recommendations for e-commerce</a></li><li><a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" rel="noopener">Google: interpreting robots.txt</a></li><li><a href="https://support.google.com/merchants/answer/6069143" rel="noopener">Google Merchant Center: structured data for products</a></li><li><a href="https://support.google.com/merchants/answer/13889434" rel="noopener">Google Merchant Center: free product listings</a></li></ul></section>
 <section class="article-cta"><h2>Want to see how it works on your catalog?</h2><p>I show you concretely what Google sees, what AI systems can understand and where visibility is being lost today.</p><a href="/en/contact">Book a call</a></section>`,

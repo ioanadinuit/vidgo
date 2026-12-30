@@ -9,6 +9,30 @@ export function PressCards({ locale }: { locale: Locale }) {
  const t = getContent(locale).about;
  return (
           <div className="grid gap-6 lg:grid-cols-2">
+            <BlurFade delay={0} className="lg:col-span-2">
+              <SpotlightCard className="p-8">
+               <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+                <div>
+                  <div className="flex items-center gap-3 text-xs">
+                    <span className="rounded-full border border-primary/30 bg-primary/10 px-2.5 py-1 font-display font-bold uppercase tracking-[0.15em] text-primary">
+                      {t.press.interview.kind}
+                    </span>
+                    <span className="text-muted-foreground">
+                      {t.press.interview.outlet} · <time dateTime={t.press.interview.date}>{t.press.interview.dateLabel}</time>
+                    </span>
+                  </div>
+                  <h3 className="mt-4 text-xl font-semibold tracking-tight text-balance">{t.press.interview.title}</h3>
+                  <p className="mt-2 text-base text-muted-foreground">{t.press.interview.body}</p>
+                </div>
+                <Button variant="outline" className="shrink-0 self-start" asChild>
+                  <a href={t.press.interview.href} rel="noopener" target="_blank">
+                    {t.press.interview.cta}
+                    <ArrowUpRightIcon />
+                  </a>
+                </Button>
+               </div>
+              </SpotlightCard>
+            </BlurFade>
             <BlurFade>
               <SpotlightCard className="flex h-full flex-col">
                 <a href={t.press.article.href} rel="noopener" target="_blank" className="block overflow-hidden">

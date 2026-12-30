@@ -19,7 +19,7 @@ export const common: CommonContent = {
     { text: "Contact", href: "/en/contact" },
   ],
   header: {
-    homeLabel: "VidGo Technology — home",
+    homeLabel: "Vendy Stack — home",
     menuLabel: "Main menu",
     bookDemo: "Request a free demo",
   },
@@ -63,8 +63,8 @@ export const common: CommonContent = {
         ],
       },
     ],
-    copyright: "© 2026 VidGo Technology · Complete e-commerce platform, maintained end to end.",
-    company: "VidGo Technologies is a product of E SHOP TECH SRL · Tax ID (CUI) 50709956 · Trade Register no. J2024031300009 · Str. Răsăritului 73, 400587 Cluj-Napoca, Cluj county, Romania",
+    copyright: "© 2026 Vendy Stack · Complete e-commerce platform, maintained end to end.",
+    company: "Vendy Stack is a product of E SHOP TECH SRL · Tax ID (CUI) 50709956 · Trade Register no. J2024031300009 · Str. Răsăritului 73, 400587 Cluj-Napoca, Cluj county, Romania",
     founder: "Ioana Dinu · Founder",
   },
   cta: {

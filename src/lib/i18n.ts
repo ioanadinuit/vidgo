@@ -24,6 +24,7 @@ const pathMap: Record<string, string> = {
   "/": "/en",
   "/presa": "/en/press",
   "/studiu-de-caz": "/en/case-study",
+  "/studiu-de-caz/optimac": "/en/case-study/optimac",
   "/platforma": "/en/platform",
   "/securitate": "/en/security",
   "/despre": "/en/about",

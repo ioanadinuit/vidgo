@@ -2,7 +2,7 @@ import { Fragment } from "react";
 
 /**
  * Renders a dictionary title with `**phrase**` marks as the accent span the
- * section headings use, e.g. "Stores running on **VidGo**.".
+ * section headings use, e.g. "Stores running on **Vendy Stack**.".
  */
 export function Highlight({ text }: { text: string }) {
   const parts = text.split("**");

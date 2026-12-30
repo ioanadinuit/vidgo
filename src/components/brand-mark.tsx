@@ -1,10 +1,10 @@
 import { cn } from "@/lib/utils";
 
-/** The VidGo mark from the brand assets: white blob, cobalt chevrons, orange point. Reads on dark and light. */
+/** The Vendy Stack mark (shopping bag with a V-shaped arrow) on a white disc. Reads on dark and light. */
 export function BrandMark({ className }: { className?: string }) {
   return (
     <img
-      src="/assets/vidgo-mark.svg"
+      src="/assets/vendystack-mark.svg"
       alt=""
       aria-hidden="true"
       width={32}

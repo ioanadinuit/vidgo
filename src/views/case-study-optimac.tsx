@@ -60,7 +60,7 @@ export function CaseStudyOptimacView({ locale }: { locale: Locale }) {
             )}>
             <div className="chapter-stats">
               <div><strong>PrestaShop</strong><p>{t("magazinul de dinainte", "the previous store")}</p></div>
-              <div><strong>Clearvisio</strong><p>{t("sistemul ERP", "the ERP system")}</p></div>
+              <div><strong>Clearvis.io</strong><p>{t("sistemul ERP", "the ERP system")}</p></div>
               <div><strong>{t("Furnizori", "Suppliers")}</strong><p>{t("datele primite de la ei", "the data they provided")}</p></div>
             </div>
             <ul className="case-points">
@@ -72,8 +72,8 @@ export function CaseStudyOptimacView({ locale }: { locale: Locale }) {
           </CaseSection>
 
           <CaseSection id={cErp.id} eyebrow={cErp.label} detailsLabel={detailsLabel}
-            title={t("Integrare cu sistemul ERP Clearvisio", "Integration with the Clearvisio ERP system")}
-            takeaway={t("Toate comenzile ajung în Clearvisio.", "All orders reach Clearvisio.")}>
+            title={t("Integrare cu sistemul ERP Clearvis.io", "Integration with the Clearvis.io ERP system")}
+            takeaway={t("Toate comenzile ajung în Clearvis.io.", "All orders reach Clearvis.io.")}>
             <div className="chapter-stats">
               <div><strong>{t("Produse", "Products")}</strong><p>{t("produse, prețuri și stoc", "products, prices and stock")}</p></div>
               <div><strong>{t("Cumpărători", "Shoppers")}</strong><p>{t("cumpărători și consimțăminte", "shoppers and consents")}</p></div>

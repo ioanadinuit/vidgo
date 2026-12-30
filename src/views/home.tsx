@@ -395,7 +395,7 @@ export function HomeView({ locale }: { locale: Locale }) {
           </div>
           <BlurFade delay={0.2}>
             <div className="mt-6 grid gap-6 md:grid-cols-2">
-              <div className="flex flex-col justify-between gap-8 rounded-2xl border border-[#64B846]/40 bg-[#F7F4EE] p-8 text-[#1E1E1E]">
+              <div className="flex flex-col justify-between gap-8 rounded-2xl border border-[#64B846]/40 bg-white p-8 text-[#1E1E1E]">
                 <div>
                   <span className="inline-flex items-center gap-2 rounded-full bg-[#64B846]/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#2F7420]">
                     <span className="relative flex size-2">
@@ -413,20 +413,17 @@ export function HomeView({ locale }: { locale: Locale }) {
                       href="https://optimac.ro"
                       rel="noopener"
                       target="_blank"
-                      className="inline-flex items-center gap-1 rounded-full border border-[#64B846]/60 px-4 py-2 text-sm font-semibold text-[#2F7420] transition-colors hover:bg-black/5"
-                    >
-                      {t.portfolio.current}
-                      <ArrowUpRightIcon className="size-4" />
-                    </a>
-                    <a
-                      href="https://optimac-qngg.vidgotech.com/"
-                      rel="noopener"
-                      target="_blank"
                       className="inline-flex items-center gap-1 rounded-full bg-[#2F7420] px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
                     >
-                      {t.portfolio.preview}
+                      {t.portfolio.open} optimac.ro
                       <ArrowUpRightIcon className="size-4" />
                     </a>
+                    <Link
+                      href={localePath(locale, "/studiu-de-caz/optimac")}
+                      className="inline-flex items-center gap-1 rounded-full border border-[#64B846]/60 px-4 py-2 text-sm font-semibold text-[#2F7420] transition-colors hover:bg-black/5"
+                    >
+                      {t.portfolio.comingSoon.caseStudy}
+                    </Link>
                   </div>
                 </div>
               </div>

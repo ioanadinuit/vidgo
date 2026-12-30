@@ -169,8 +169,9 @@ export const home: HomeContent = {
       },
     ],
     comingSoon: {
-      kind: "Store in progress",
-      title: "We are migrating and launching the new optimac.ro soon.",
+      kind: "Live store",
+      title: "The new optiMac online store is live.",
+      caseStudy: "Case study",
       logoAlt: "optiMac",
     },
     inProgress: { kind: "Live store", title: "The new PI Medical online store is live.", name: "PI Medical" },

@@ -169,8 +169,9 @@ export const home: HomeContent = {
       },
     ],
     comingSoon: {
-      kind: "Magazin în lucru",
-      title: "Migrăm și lansăm în curând noul optimac.ro.",
+      kind: "Magazin în funcțiune",
+      title: "Noul magazin online optiMac este live.",
+      caseStudy: "Studiu de caz",
       logoAlt: "optiMac",
     },
     inProgress: { kind: "Magazin în funcțiune", title: "Noul magazin online PI Medical este live.", name: "PI Medical" },

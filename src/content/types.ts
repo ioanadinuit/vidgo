@@ -137,7 +137,7 @@ export interface HomeContent {
     title: string;
     description: string;
     items: { kind: string; name: string; body: string; facts: string[] }[];
-    comingSoon: { kind: string; title: string; logoAlt: string };
+    comingSoon: { kind: string; title: string; logoAlt: string; caseStudy: string };
     inProgress: { kind: string; title: string; name: string };
     preview: string;
     current: string;

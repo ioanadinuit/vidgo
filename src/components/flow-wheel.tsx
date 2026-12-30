@@ -41,19 +41,20 @@ export function FlowWheel({ center, forwardLabel, returnLabel, forward, back, no
           return (
             <div
               key={step.label}
-              className="absolute w-36 -translate-x-1/2 -translate-y-1/2 text-center"
+              className="absolute size-9 -translate-x-1/2 -translate-y-1/2"
               style={{ left: `${left}%`, top: `${top}%` }}
             >
+              {/* The number sits exactly on the ring; its label hangs below it. */}
               <span
                 className={
                   step.back
-                    ? "mx-auto mb-1.5 flex size-9 items-center justify-center rounded-full bg-[#FD6208] text-sm font-bold text-white shadow-md"
-                    : "mx-auto mb-1.5 flex size-9 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground shadow-md"
+                    ? "flex size-9 items-center justify-center rounded-full bg-[#FD6208] text-sm font-bold text-white shadow-md"
+                    : "flex size-9 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground shadow-md"
                 }
               >
                 {i + 1}
               </span>
-              <span className="block rounded-lg bg-background/90 px-2 py-0.5 text-sm font-medium leading-tight backdrop-blur">
+              <span className="absolute left-1/2 top-full mt-1.5 block w-36 -translate-x-1/2 rounded-lg bg-background/90 px-2 py-0.5 text-center text-sm font-medium leading-tight backdrop-blur">
                 {step.label}
               </span>
             </div>
